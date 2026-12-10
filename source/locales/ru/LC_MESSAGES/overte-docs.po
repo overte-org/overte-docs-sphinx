@@ -10,7 +10,7 @@ msgstr ""
 "Project-Id-Version: Overte Docs\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-20 17:11+0000\n"
-"PO-Revision-Date: 2026-12-10 01:10+0000\n"
+"PO-Revision-Date: 2026-12-11 06:36+0000\n"
 "Last-Translator: Pavel Volkov <plvolkov14@gmail.com>\n"
 "Language-Team: Russian <https://weblate.overte.org/projects/overte/overte-"
 "documentation/ru/>\n"
@@ -1171,7 +1171,7 @@ msgstr ""
 
 #: ../../source/create/3d-models/import-model.rst:31
 msgid "Click 'Open this Domain's Asset Server'."
-msgstr "Нажмите Открыть этот Домен Ресурсов Сервер."
+msgstr "Нажмите 'Открыть Сервер Ресурсов этого Домена'."
 
 #: ../../source/create/3d-models/import-model.rst:32
 msgid "In the Asset Browser, browse to the model you would like to import."
@@ -10363,7 +10363,7 @@ msgstr "Интерфейс"
 #: ../../source/developer.rst:11 ../../source/developer/domain-server.rst:3
 #: ../../source/explore/get-started/architecture.rst:42
 msgid "Domain Server"
-msgstr "Доменный сервер"
+msgstr "Сервер Домена"
 
 #: ../../source/developer.rst:11 ../../source/developer/assignment-client.rst:3
 #: ../../source/explore/get-started/architecture.rst:65
@@ -13260,6 +13260,8 @@ msgid ""
 "This page shows how different parts of the system work together to give "
 "you the best VR experience."
 msgstr ""
+"В этом разделе показано, как различные части системы взаимодействуют, чтобы "
+"обеспечить вам наилучшее VR-погружение."
 
 #: ../../source/explore/get-started/architecture.rst:12
 msgid "Architecture Overview"
@@ -13279,6 +13281,10 @@ msgid ""
 "can :doc:`visit places <../travel>`, :doc:`meet people <../socialize>`, "
 "`attend live events <../socialize.html#attend-live-events>`_ and more."
 msgstr ""
+"`Интерфейс Overte`_ отвечает за вашу VR-среду. С его помощью вы можете "
+":doc:`посещать миры (Места) <../travel>`, :doc:`знакомиться <../socialize>`, "
+"`ходить на живые мероприятия <../socialize.html#attend-live-events>`_ и "
+"многое другое."
 
 #: ../../source/explore/get-started/architecture.rst:17
 msgid ""
@@ -13287,6 +13293,10 @@ msgid ""
 "settings <../../host/configure-settings>`, such as audio spatialization, "
 "user permissions, and running scripts."
 msgstr ""
+"`Сервер домена`_ — это сервер, который обслуживает домен. Он размещает "
+"контент и управляет :doc:`глобальными настройками <../../host/configure-"
+"settings>` домена, такими как пространственное звучание, права доступа "
+"пользователей и работающие скрипты."
 
 #: ../../source/explore/get-started/architecture.rst:18
 msgid ""
@@ -13294,6 +13304,9 @@ msgid ""
 "of these services is maintained by Overte so that you can sign in and "
 "move seamlessly between places."
 msgstr ""
+"`Глобальные сервисы`_ соединяют все серверы вместе. Экземпляры этих сервисов "
+"поддерживаются Overte, чтобы вы могли беспрепятственно входить в систему и "
+"перемещаться между местами."
 
 #: ../../source/explore/get-started/architecture.rst:24
 msgid "Overte Interface"
@@ -13907,19 +13920,19 @@ msgstr ""
 
 #: ../../source/explore/get-started/install.rst:5
 msgid "Overte is currently available for Linux and Windows."
-msgstr ""
+msgstr "На текущий момент Overte доступна для Linux и Windows."
 
 #: ../../source/explore/get-started/install.rst:7
-#, fuzzy
 msgid ""
 "For Linux the Interface Client is provided as an AppImage. There are "
 "seperate domain server packages available for common Linux distributions."
 " To set up your own domain on Linux, see: :doc:`Host a Domain from a "
 "Local or Cloud Linux Server <../../host/server-setup/linux-server>`."
 msgstr ""
-"В настоящее время сервер не является частью Interface Linux AppImage. Для"
-" размещения домена см. раздел :doc:`Хостинг домена на локальном или "
-"облачном сервере Linux <../../host/server-setup/linux-server>`."
+"Для Linux клиент Интерфейс предоставляется в виде AppImage. Для популярных "
+"дистрибутивов также есть отдельные пакеты сервера домена . Информацию о "
+"настройке собственного домена в Linux смотрите: :doc:`Размещение домена на "
+"локальном или облачном сервере Linux <../../host/server-setup/linux-server>`."
 
 #: ../../source/explore/get-started/install.rst:9
 msgid ""
@@ -13927,6 +13940,9 @@ msgid ""
 "domain server so you can :doc:`host your own content <../../host>` easily"
 " from your own computer."
 msgstr ""
+"Для Windows установщик включает в себя как клиентский интерфейс, так и "
+"сервер домена, так что вы можете легко :doc:`размещать собственный контент "
+"<../../host>` прямо со своего компьютера."
 
 #: ../../source/explore/get-started/install.rst:16
 msgid "System Requirements"
@@ -14017,15 +14033,14 @@ msgstr ""
 " для работы Overte:"
 
 #: ../../source/explore/get-started/install.rst:46
-#, fuzzy
 msgid ""
 "If you are using Interface only to explore Overte, then you should have "
 "Internet speeds of at least **10 Mbit/s download** and **2 Mbit/s "
 "upload**."
 msgstr ""
-"Если вы используете Интерфейс только для путешествия по метавселенной, то"
-" скорость интернета должна быть не менее **10 Мбит/с на загрузку** и **2 "
-"Мбит/с на выгрузку**."
+"Если вы используете Интерфейс только для путешествия по Overte, то скорость "
+"интернета должна быть не менее **10 Мбит/с входящая** и **2 Мбит/с "
+"исходящая**."
 
 #: ../../source/explore/get-started/install.rst:47
 msgid ""
@@ -14035,12 +14050,11 @@ msgid ""
 "Mbit/s upload** per user if you host your assets on an external web "
 "server rather than your domain server."
 msgstr ""
-"Если вы размещаете доменный сервер на удаленной машине или на своем "
-"локальном компьютере, вам необходимо добавить **10 Мбит/с на выгрузку** "
-"для каждого пользователя, которому вы хотите разрешить одновременно "
-"заходить на ваш домен. И всего **2 Мбит/с на выгрузку** на пользователя, "
-"если вы размещаете свои ресурсы на внешнем веб-сервере, а не на доменном "
-"сервере."
+"Если вы размещаете сервер домена на удаленной машине или на своем локальном "
+"компьютере, вам необходимо добавить **10 Мбит/с на выгрузку** для каждого "
+"пользователя, которому вы хотите разрешить одновременно заходить на ваш "
+"домен. И всего **2 Мбит/с на выгрузку** на пользователя, если вы размещаете "
+"свои ресурсы на внешнем веб-сервере, а не на сервере домена."
 
 #: ../../source/explore/get-started/install.rst:50
 msgid ""
@@ -14074,27 +14088,28 @@ msgstr ""
 "<https://overte.org/downloads.html>`_."
 
 #: ../../source/explore/get-started/install.rst:62
-#, fuzzy
 msgid ""
 "If you intend to use Overte in VR mode with an HMD, ensure your OpenVR or"
 " OpenXR runtime is also installed on your system before launching Overte."
 msgstr ""
-"Если вы планируете использовать Overte в режиме VR с HMD, убедитесь, что "
-"SteamVR или Oculus Runtime также установлены в вашей системе перед "
-"запуском Overte. Режим VR не поддерживается на macOS. Oculus Runtime не "
-"поддерживается на Linux."
+"Если вы планируете использовать Overte в режиме VR с HMD, то перед запуском "
+"убедитесь, что OpenVR или OpenVR Runtime уже установлены в вашей системе."
 
 #: ../../source/explore/get-started/install.rst:64
 msgid ""
 "We currently recommend using the SteamVR runtime with OpenVR for the best"
 " experience, including full body tracking."
 msgstr ""
+"Мы также рекомендуем использовать SteamVR runtime вместе с OpenVR для "
+"лучшего качества, включая отслеживание движений тела."
 
 #: ../../source/explore/get-started/install.rst:66
 msgid ""
 "Overte also supports OpenXR runtimes, including Monada and Wivrn, however"
 " there are still some issues with body tracking."
 msgstr ""
+"Еще Overte поддерживает среды выполнения OpenXR, включая Monada и Wivrn, "
+"однако с отслеживанием тела все еще есть проблемы."
 
 #: ../../source/explore/get-started/install.rst:74
 msgid ""
@@ -14126,13 +14141,12 @@ msgid "Linux Install"
 msgstr "Linux"
 
 #: ../../source/explore/get-started/install.rst:91
-#, fuzzy
 msgid ""
 "Mark the downloaded AppImage file as executable. (for example, with "
 "``chmod +x Overte-2025.12.1-x86_64.AppImage``.)"
 msgstr ""
-"Пометьте загруженный файл AppImage как исполняемый. (например так: "
-"``chmod +x Overte-x86_64_20220219.AppImage``.)"
+"Сделайте загруженный файл AppImage исполняемым. (например так: ``chmod +x "
+"Overte-2025.12.1-x86_64.AppImage``.)"
 
 #: ../../source/explore/get-started/install.rst:92
 msgid ""
@@ -14163,17 +14177,16 @@ msgid "Upgrade Overte"
 msgstr "Обновление Overte"
 
 #: ../../source/explore/get-started/install.rst:101
-#, fuzzy
 msgid ""
 "Overte is always changing, as we work to improve performance and add "
 "features that will enhance your experience in the metaverse. At any time,"
 " you can download the latest release from our `website "
 "<https://overte.org/downloads.html>`_."
 msgstr ""
-"Overte постоянно обновляется: мы работаем над улучшением "
-"производительности и добавлением новых возможностей, которые сделают ваше"
-" пребывание в метавселенной еще лучше. В любой момент вы можете загрузить"
-" последнюю версию с нашего `сайта <https://overte.org/#downloads>`_."
+"Overte постоянно обновляется: мы работаем над улучшением производительности "
+"и добавлением новых возможностей, которые сделают ваше пребывание в "
+"метавселенной еще лучше. В любое время вы можете загрузить последнюю версию "
+"с нашего `сайта <https://overte.org/downloads.html>`_."
 
 #: ../../source/explore/get-started/install.rst:104
 msgid ""
@@ -14233,43 +14246,49 @@ msgstr ""
 "(Entities). Эти данные будут удалены."
 
 #: ../../source/explore/get-started/install.rst:124
-#, fuzzy
 msgid "Linux Clean Install"
-msgstr "Linux"
+msgstr "Чистая установка на Linux"
 
 #: ../../source/explore/get-started/install.rst:126
 msgid "Find the location where you downloaded the AppImage and delete it."
-msgstr ""
+msgstr "Найдите скаченный AppImage и удалите его."
 
 #: ../../source/explore/get-started/install.rst:127
 msgid ""
 "Browse to `~/.local/share/` and delete all folders with \"Overte\" in the"
 " name."
 msgstr ""
+"Перейдите в `~/.local/share/` и удалите все директории с \"Overte\" в "
+"названии."
 
 #: ../../source/explore/get-started/install.rst:128
 msgid "Browse to `~/.config/` and delete all folders with \"Overte\" in the name."
 msgstr ""
+"Перейдите в `~/.config/` и удалите все директории с \"Overte\" в названии."
 
 #: ../../source/explore/get-started/install.rst:129
 msgid ""
 ":ref:`download<download-overte>`, and :ref:`install<install-overte-"
 "linux>` Overte again."
 msgstr ""
+":ref:`скачайте<download-overte>`, и :ref:`установите<install-overte-linux>` "
+"Overte снова."
 
 #: ../../source/explore/get-started/install.rst:133
 msgid "Windows Clean Install"
-msgstr ""
+msgstr "Чистая установка на Windows"
 
 #: ../../source/explore/get-started/install.rst:135
 msgid ""
 "Click on the Start menu and type \"Add or Remove Programs\" in your "
 "Windows search bar."
 msgstr ""
+"Нажмите на меню \"Пуск\" и введите \"Установка и удаление программ\" в "
+"строке поиска Windows."
 
 #: ../../source/explore/get-started/install.rst:136
 msgid "Uninstall any versions of Overte that are visible."
-msgstr ""
+msgstr "Удалите все установленные версии Overte."
 
 #: ../../source/explore/get-started/install.rst:137
 #, python-format
@@ -14277,6 +14296,8 @@ msgid ""
 "Once Overte is uninstalled, browse to your %Program Files% directory. "
 "Delete all folders with \"Overte\" in the name."
 msgstr ""
+"После удаления Overte перейдите в папку %Program Files%. Удалите все папки, "
+"связанные с Overte."
 
 #: ../../source/explore/get-started/install.rst:141
 msgid ""
@@ -14285,6 +14306,10 @@ msgid ""
 "client to another location on your computer before proceeding. Repeat for"
 " %AppData%/Roaming/Overte/assignment-client."
 msgstr ""
+"Следующие 3 шага навсегда удалят содержимое вашего локального сервера. Если "
+"вы хотите сохранить его содержимое, скопируйте %AppData%/Local/Overte/"
+"assignment-client в другое место на вашем компьютере, прежде чем продолжить. "
+"Повторите то же самое для %AppData%/Roaming/Overte/assignment-client."
 
 #: ../../source/explore/get-started/install.rst:145
 #, python-format
@@ -14295,6 +14320,10 @@ msgid ""
 "View and make sure \"Hidden Items\" is checked. Delete all folders with "
 "\"Overte\" in the name."
 msgstr ""
+"Перейдите в папку %AppData% (обычно ``C:/Users/<your_username>/AppData/"
+"Local``). Если вы не видите папку, убедитесь, что у вас есть доступ к "
+"скрытым папкам: в проводнике файлов нажмите \"Вид\" и проверьте установлен "
+"ли флажок \"Скрытые элементы\". Удалите все папки, связанные с Overte."
 
 #: ../../source/explore/get-started/install.rst:147
 #, python-format
@@ -14303,6 +14332,8 @@ msgid ""
 "``C:/Users/<your_username>/AppData/Roaming``). Delete all folders with "
 "\"Overte\" in the name."
 msgstr ""
+"Перейдите в папку роуминга %AppData% (обычно ``C:/Users/<your_username>/"
+"AppData/Roaming``). Удалите все папки, связанные с Overte."
 
 #: ../../source/explore/get-started/install.rst:148
 msgid ""
@@ -14310,6 +14341,9 @@ msgid ""
 "To restore your local Server's content, copy the ``assignment-client`` "
 "folders you previously saved back into their respective locations."
 msgstr ""
+":ref:`Переустановите Overte<install-overte-windows>`, используя описанные "
+"выше шаги. Чтобы восстановить содержимое локального сервера, скопируйте "
+"ранее сохраненные папки ``assignment-client`` обратно."
 
 #: ../../source/explore/get-started/install.rst:153
 msgid ":doc:`Install Your Domain <../../host/server-setup>`"
@@ -19326,6 +19360,10 @@ msgid ""
 "version has been released, all of our users will be prompted to update to"
 " the latest (and most stable) release."
 msgstr ""
+"Overte постоянно развивается: мы работаем над повышением производительности "
+"и добавлением функций, которые сделают ваше пребывание в метавселенной еще "
+"комфортнее. Если вышла новая версия, всем нашим пользователям будет "
+"предложено обновиться до последней (и наиболее стабильной) версии."
 
 #: ../../source/host/maintain-domain/update-software.rst:12
 msgid "Protocol Compatibility"
