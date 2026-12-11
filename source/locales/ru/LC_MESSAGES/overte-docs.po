@@ -10,7 +10,7 @@ msgstr ""
 "Project-Id-Version: Overte Docs\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-20 17:11+0000\n"
-"PO-Revision-Date: 2026-12-11 06:36+0000\n"
+"PO-Revision-Date: 2026-12-11 21:36+0000\n"
 "Last-Translator: Pavel Volkov <plvolkov14@gmail.com>\n"
 "Language-Team: Russian <https://weblate.overte.org/projects/overte/overte-"
 "documentation/ru/>\n"
@@ -964,7 +964,7 @@ msgstr ""
 #: ../../source/script/get-started-with-scripting.rst:56
 #: ../../source/script/get-started-with-scripting.rst:102
 msgid "Description"
-msgstr ""
+msgstr "Описание"
 
 #: ../../source/create/3d-models/import-animations.rst:49
 msgid "Play Automatically"
@@ -11776,7 +11776,7 @@ msgstr ""
 
 #: ../../source/developer/build/BUILD_LINUX.md:155
 msgid "Assignment clients"
-msgstr ""
+msgstr "Клиенты заданий"
 
 #: ../../source/developer/build/BUILD_LINUX.md:157
 msgid "Running assignment client:"
@@ -12864,17 +12864,17 @@ msgstr ""
 #: ../../source/explore/get-started/install.rst:3
 #: ../../source/explore/get-started/install.rst:72
 msgid "Install Overte"
-msgstr "Установка Overte"
+msgstr "Установка"
 
 #: ../../source/explore/get-started.rst:9
 #: ../../source/explore/get-started/architecture.rst:3
 msgid "Understand the Architecture"
-msgstr "Понимание Архитектуры"
+msgstr "Архитектура"
 
 #: ../../source/explore/get-started.rst:9
 #: ../../source/explore/get-started/setup-audio.rst:3
 msgid "Set Up Your Audio Devices"
-msgstr ""
+msgstr "Настройка звука"
 
 #: ../../source/explore/get-started.rst:9
 #: ../../source/explore/get-started/vr-controls.rst:3
@@ -13265,7 +13265,7 @@ msgstr ""
 
 #: ../../source/explore/get-started/architecture.rst:12
 msgid "Architecture Overview"
-msgstr "Обзор Архитектуры"
+msgstr "Обзор"
 
 #: ../../source/explore/get-started/architecture.rst:14
 msgid ""
@@ -13310,7 +13310,7 @@ msgstr ""
 
 #: ../../source/explore/get-started/architecture.rst:24
 msgid "Overte Interface"
-msgstr ""
+msgstr "Интерфейс Overte"
 
 #: ../../source/explore/get-started/architecture.rst:26
 msgid ""
@@ -13320,16 +13320,23 @@ msgid ""
 "with the `domain server`_ that is hosting the virtual world, alongside "
 "any `global services`_."
 msgstr ""
+"Интерфейс Overte (или просто 'Interface') — это основной пользовательский "
+"интерфейс в Overte. Он используется для путешествия в метавселенной и "
+"взаимодействия с людьми со всего мира. При входе в домен ваш Интерфейс "
+"подключается `серверу домена`_ , на котором размещен виртуальный мир, а "
+"также ко всем `глобальным сервисам`_."
 
 #: ../../source/explore/get-started/architecture.rst:28
 msgid ""
 "You can download and use the Interface on your computer. See `Install "
 "Overte <install.html>`_."
 msgstr ""
+"Вы можете загрузить и использовать Интерфейс на своем компьютере. Смотрите "
+"`Установка Overte <install.html>`_."
 
 #: ../../source/explore/get-started/architecture.rst:34
 msgid "Physics Engine"
-msgstr ""
+msgstr "Физический движок"
 
 #: ../../source/explore/get-started/architecture.rst:36
 msgid ""
@@ -13339,6 +13346,11 @@ msgid ""
 "object falls to the ground and bounces, or when two or more objects "
 "collide, their movements are computed by the physics engine."
 msgstr ""
+"Ваше погружение в VR не будет реалистичным без физики. Overte включает в "
+"себя `физический движок <http://bulletphysics.org>`_ , который моделирует "
+"поведение объектов в соответствии с законами Ньютона. Когда объект падает на "
+"землю и отскакивает, или когда два или более объекта сталкиваются, их "
+"движения вычисляются физическим движком."
 
 #: ../../source/explore/get-started/architecture.rst:38
 msgid ""
@@ -13346,6 +13358,9 @@ msgid ""
 "coordinates the results to produce a consistent simulation across the "
 "entire domain."
 msgstr ""
+"Каждый Интерфейс использует свой собственный физический движок, а сервер "
+"объектов координирует результаты для обеспечения согласованной симуляции на "
+"всем домене."
 
 #: ../../source/explore/get-started/architecture.rst:44
 msgid ""
@@ -13355,6 +13370,11 @@ msgid ""
 "to visit a domain, just like you would need a web address to visit a "
 "website."
 msgstr ""
+"Домен — это пространственная симуляция в Overte, которую вы можете посетить. "
+"Он обрабатывается набором программ на одном или нескольких компьютерах. "
+"Чтобы зайти в него, нужно знать :doc:`имя места <../../host/configure-"
+"settings/place-setting>`, размещённого на этом домене, — так же, как для "
+"сайта нужен веб-адрес."
 
 #: ../../source/explore/get-started/architecture.rst:46
 msgid ""
@@ -13365,10 +13385,16 @@ msgid ""
 "as audio, entities, and avatars. Everything that you see, hear, and do in"
 " your domain is managed by the server stack."
 msgstr ""
+"Вы можете :doc:`создать свой домен <../../host/server-setup>` и разместить "
+"его на своем компьютере или на облачном сервере, чтобы сделать его доступным "
+"для других пользователей. Серверный стек вашего домена — это набор "
+"компонентов, которые моделируют и управляют различными аспектами домена, "
+"такими как звук, объекты и аватары. Все, что вы видите, слышите и делаете в "
+"вашем домене, управляется серверным стеком."
 
 #: ../../source/explore/get-started/architecture.rst:52
 msgid "Server Stack"
-msgstr ""
+msgstr "Серверный стек"
 
 #: ../../source/explore/get-started/architecture.rst:54
 msgid ""
@@ -13377,6 +13403,10 @@ msgid ""
 "Assignment Clients, because from the perspective of the domain server, "
 "they are clients that take on different roles."
 msgstr ""
+"Сервер домена (Domain server) находится на вершине этого стека. Его задача — "
+"распределять задания между остальными компонентами. Эти компоненты "
+"называются Клиенты заданий (Assignment Clients) , потому что с точки зрения "
+"сервера домена они являются клиентами, которые берут на себя различные роли."
 
 #: ../../source/explore/get-started/architecture.rst:56
 msgid ""
@@ -13389,10 +13419,17 @@ msgid ""
 "client can function as one of the six types mentioned. The domain server "
 "determines which assignment client functions as which mixer."
 msgstr ""
+"Стек сервера управляет не только тем, каким ваш домен видите вы, но и тем, "
+"каким его видят все, кто его посещает. То есть сервер домена раздаёт задания "
+"на симуляцию и передаёт подключающимся интерфейсным клиентам IP-адреса "
+"исполнителей этих заданий. Сервер домена представляет собой единый "
+"исполняемый файл, который запускает клиенты заданий, которые по запросу "
+"становятся различными микшерами. Каждый клиент заданий может работать как "
+"один из шести типов. Тип микшера определяет сервер домена."
 
 #: ../../source/explore/get-started/architecture.rst:60
 msgid "Assignment Clients"
-msgstr ""
+msgstr "Клиенты заданий"
 
 #: ../../source/explore/get-started/architecture.rst:62
 msgid ""
@@ -13400,10 +13437,13 @@ msgid ""
 "also communicate directly with the Interface clients connected to a "
 "domain. There are six types of assignment clients:"
 msgstr ""
+"Клиенты заданий, управляющие доменом, контролируют и регулируют различные "
+"его аспекты. Они также напрямую взаимодействуют с Интерфейсом пользователей, "
+"подключенных к домену. Существует шесть типов клиентов:"
 
 #: ../../source/explore/get-started/architecture.rst:67
 msgid "Avatar Mixer"
-msgstr ""
+msgstr "Микшер Аватаров"
 
 #: ../../source/explore/get-started/architecture.rst:67
 msgid ""
@@ -13412,10 +13452,14 @@ msgid ""
 "around the domain. For example, it tracks how you move your head while "
 "wearing a Head Mounted Display (HMD)."
 msgstr ""
+"Этот микшер отвечает за ваше виртуальное присутствие в любом домене. Он "
+"отслеживает ваше местоположение, используемый аватар и ваши перемещения по "
+"домену. Например, он отслеживает движения вашей головы при использовании "
+"шлема виртуальной реальности (HMD)."
 
 #: ../../source/explore/get-started/architecture.rst:71
 msgid "Audio Mixer"
-msgstr ""
+msgstr "Микшер звука"
 
 #: ../../source/explore/get-started/architecture.rst:71
 msgid ""
@@ -13424,10 +13468,14 @@ msgid ""
 "Audio mixer can customize a stereo mix for you based on your position "
 "relative to the audio source."
 msgstr ""
+"Сводит все звуки, будь то голос или окружающая среда. И делает это не только "
+"для аватаров, но и для всех объектов в домене. Микшер звука формирует для "
+"вас индивидуальный стереомикс — он зависит от того, где вы находитесь и где "
+"расположен источник звука."
 
 #: ../../source/explore/get-started/architecture.rst:75
 msgid "Entity Server"
-msgstr ""
+msgstr "Сервер объектов"
 
 #: ../../source/explore/get-started/architecture.rst:75
 msgid ""
@@ -13437,10 +13485,13 @@ msgid ""
 "server, which in turn relays the information to all clients currently "
 "visiting the domain."
 msgstr ""
+"Отслеживает все объекты и их свойства в домене, от описания и положения до "
+"любых действий, который, в свою очередь, передает информацию интерфейсам "
+"всех пользователей на домене."
 
 #: ../../source/explore/get-started/architecture.rst:80
 msgid "Asset Server"
-msgstr ""
+msgstr "Сервер ресурсов"
 
 #: ../../source/explore/get-started/architecture.rst:80
 msgid ""
@@ -13448,10 +13499,13 @@ msgid ""
 " by the domain. It functions like a Web server, but using protocols tuned"
 " to Overte's architecture."
 msgstr ""
+"Предоставляет копии моделей, аудиофайлов, скриптов и других медиафайлов, "
+"используемых доменом. Он функционирует как веб-сервер, но использует "
+"протоколы, оптимизированные под архитектуру Overte."
 
 #: ../../source/explore/get-started/architecture.rst:83
 msgid "Agent"
-msgstr ""
+msgstr "Агент"
 
 #: ../../source/explore/get-started/architecture.rst:83
 msgid ""
@@ -13459,16 +13513,22 @@ msgid ""
 "get your avatar to clap, or create a bowling alley, the Agent will "
 "execute it. It can see entities, avatars, and send audio."
 msgstr ""
+"Исполняет написанные пользователем программы на JavaScript. Если вы создали "
+"скрипт, чтобы ваш аватар хлопал в ладоши или чтобы создать боулинг-аллею, "
+"Агент выполнит его. Агент может \"видеть\" объекты и аватаров, а также "
+"воспроизводить звук."
 
 #: ../../source/explore/get-started/architecture.rst:86
 msgid "Messages Mixer"
-msgstr ""
+msgstr "Микшер сообщений"
 
 #: ../../source/explore/get-started/architecture.rst:86
 msgid ""
 "Provides communication between scripts running in different programs "
 "connected to the domain, which could be Interfaces or Agents."
 msgstr ""
+"Обеспечивает связь между скриптами, работающими в разных программах, "
+"подключенных к домену, которые могут быть Интерфейсами или Агентами."
 
 #: ../../source/explore/get-started/architecture.rst:90
 msgid ""
@@ -13480,14 +13540,20 @@ msgid ""
 "instance, multiple audio mixers could be used to mix the audio in "
 "different geographic regions of the domain."
 msgstr ""
+"Как правило, сервер домена управляет всеми этими компонентами: пятью "
+"выделенными клиентами заданий и необходимым количеством клиентских агентов. "
+"И все же, можно распределить эти клиенты по нескольким компьютерам и даже "
+"разделить каждую функцию между иерархией компонентов заданий, которые могут "
+"находиться на разных машинах. Например, для микширования звука в различных "
+"географических регионах домена можно использовать несколько аудиомикшеров."
 
 #: ../../source/explore/get-started/architecture.rst:94
 msgid "Global Services"
-msgstr ""
+msgstr "Глобальные сервисы"
 
 #: ../../source/explore/get-started/architecture.rst:96
 msgid "Overte maintains global services to connect different servers together."
-msgstr ""
+msgstr "Overte подключает разные серверы друг к другу через глобальные сервисы."
 
 #: ../../source/explore/get-started/architecture.rst:103
 msgid ":doc:`Install Overte <install>`"
@@ -14039,8 +14105,8 @@ msgid ""
 "upload**."
 msgstr ""
 "Если вы используете Интерфейс только для путешествия по Overte, то скорость "
-"интернета должна быть не менее **10 Мбит/с входящая** и **2 Мбит/с "
-"исходящая**."
+"интернета должна быть не менее **10 Мбит/с входящий** и **2 Мбит/с "
+"исходящий**."
 
 #: ../../source/explore/get-started/install.rst:47
 msgid ""
@@ -14051,9 +14117,9 @@ msgid ""
 "server rather than your domain server."
 msgstr ""
 "Если вы размещаете сервер домена на удаленной машине или на своем локальном "
-"компьютере, вам необходимо добавить **10 Мбит/с на выгрузку** для каждого "
+"компьютере, вам необходимо добавить **10 Мбит/с исходящий** для каждого "
 "пользователя, которому вы хотите разрешить одновременно заходить на ваш "
-"домен. И всего **2 Мбит/с на выгрузку** на пользователя, если вы размещаете "
+"домен. И всего **2 Мбит/с исходящий** на пользователя, если вы размещаете "
 "свои ресурсы на внешнем веб-сервере, а не на сервере домена."
 
 #: ../../source/explore/get-started/install.rst:50
@@ -14320,9 +14386,9 @@ msgid ""
 "View and make sure \"Hidden Items\" is checked. Delete all folders with "
 "\"Overte\" in the name."
 msgstr ""
-"Перейдите в папку %AppData% (обычно ``C:/Users/<your_username>/AppData/"
-"Local``). Если вы не видите папку, убедитесь, что у вас есть доступ к "
-"скрытым папкам: в проводнике файлов нажмите \"Вид\" и проверьте установлен "
+"Перейдите в папку %AppData% (обычно ``C:/Users/<ваше_имя_пользователя>/"
+"AppData/Local``). Если вы не видите папку, убедитесь, что у вас есть доступ "
+"к скрытым папкам: в проводнике файлов нажмите \"Вид\" и проверьте установлен "
 "ли флажок \"Скрытые элементы\". Удалите все папки, связанные с Overte."
 
 #: ../../source/explore/get-started/install.rst:147
@@ -14332,8 +14398,9 @@ msgid ""
 "``C:/Users/<your_username>/AppData/Roaming``). Delete all folders with "
 "\"Overte\" in the name."
 msgstr ""
-"Перейдите в папку роуминга %AppData% (обычно ``C:/Users/<your_username>/"
-"AppData/Roaming``). Удалите все папки, связанные с Overte."
+"Перейдите в папку роуминга %AppData% (обычно ``C:/Users/"
+"<ваше_имя_пользователя>/AppData/Roaming``). Удалите все папки, связанные с "
+"Overte."
 
 #: ../../source/explore/get-started/install.rst:148
 msgid ""
@@ -14356,6 +14423,10 @@ msgid ""
 "Usually, your computer will automatically detect a plugged in headset and"
 " you will not need to configure your audio devices any further."
 msgstr ""
+"При первом входе Overte сам определит системные настройки аудиоустройств "
+"вашего компьютера и будем использовать их для работы. Обычно ваш компьютер "
+"автоматически распознает подключенные наушники, и вам не потребуется "
+"дополнительно настраивать их."
 
 #: ../../source/explore/get-started/setup-audio.rst:7
 msgid ""
@@ -14390,6 +14461,14 @@ msgid ""
 "applications on your computer, then you can change your device in the "
 "application."
 msgstr ""
+"Пространственный 3D-звук Overte точно улучшит ваше погружение в кибер-"
+"пространстве, независимо от того, используете ли вы режим рабочего стола или "
+"VR. По умолчанию мы выберем аудиоустройства, обнаруженные вашей операционной "
+"системой или VR-шлемом. Если вы хотите использовать другой шлем или "
+"аудиосистему, чем задано в системе, вы можете изменить устройство по "
+"умолчанию на вашем компьютере. Если вам необходимо использовать для Overte "
+"другое устройство, отличное от других приложений на вашем компьютере, вы "
+"можете изменить устройство в самом приложении."
 
 #: ../../source/explore/get-started/setup-audio.rst:28
 msgid ""
@@ -14415,6 +14494,10 @@ msgid ""
 " different. In these cases, we encourage you to enable `acoustic echo "
 "cancellation <#id1>`_ for improved audio quality."
 msgstr ""
+"Если вы используете гарнитуру с микрофоном, то устройства ввода и вывода, "
+"скорее всего, будут одним и тем же устройством. Однако, если вы используете "
+"В таких случаях мы рекомендуем включить акустическое `подавление эха <#id1>"
+"`_ для улучшения качества звука."
 
 #: ../../source/explore/get-started/setup-audio.rst:33
 msgid ""
