@@ -10,7 +10,7 @@ msgstr ""
 "Project-Id-Version: Overte Docs\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-20 17:11+0000\n"
-"PO-Revision-Date: 2026-12-11 21:36+0000\n"
+"PO-Revision-Date: 2026-12-13 09:36+0000\n"
 "Last-Translator: Pavel Volkov <plvolkov14@gmail.com>\n"
 "Language-Team: Russian <https://weblate.overte.org/projects/overte/overte-"
 "documentation/ru/>\n"
@@ -14433,6 +14433,9 @@ msgid ""
 "However, some audio setups do require additional configuration. If you "
 "need to change your audio settings, read on to find out more."
 msgstr ""
+"Однако для некоторых настроек звука требуется дополнительная конфигурация. "
+"Если вам необходимо изменить параметры звука, читайте дальше, чтобы узнать "
+"больше."
 
 #: ../../source/explore/get-started/setup-audio.rst:15
 msgid "Audio \"At a Glance\""
@@ -14445,6 +14448,9 @@ msgid ""
 "turned on or off in your Audio settings (from the Tablet or HUD, click "
 "**Audio**)."
 msgstr ""
+"Основные настройки звука отображаются в верхнем левом углу окна Интерфейса. "
+"Это называется \"Индикатор уровня звука\", и его можно включить или "
+"выключить в настройках звука (из Планшета или в HUD нажмите **Audio**)."
 
 #: ../../source/explore/get-started/setup-audio.rst:23
 msgid "Change your Input or Output Device"
@@ -14477,6 +14483,9 @@ msgid ""
 "devices include a USB microphone or a microphone headset that is plugged "
 "into your computer."
 msgstr ""
+"*Устройство ввода звука* — это любое устройство, которое захватывает звук и "
+"генерирует сигнал, доступный для других устройств. Примеры устройств ввода "
+"звука: USB-микрофон, микрофон-гарнитура, подключённая к компьютеру."
 
 #: ../../source/explore/get-started/setup-audio.rst:29
 msgid ""
@@ -14485,6 +14494,10 @@ msgid ""
 " output devices include your desktop computer speakers, headphones, or "
 "huge speakers in a movie theater."
 msgstr ""
+"*Устройство вывода звука* — это любое устройство, которое получает "
+"информацию из аудиофайлов и преобразует ее в слышимые звуковые сигналы. "
+"Примерами устройств вывода звука могут служить колонки вашего компьютера, "
+"наушники или большие колонки в кинотеатре."
 
 #: ../../source/explore/get-started/setup-audio.rst:31
 msgid ""
@@ -14505,29 +14518,32 @@ msgid ""
 " to completely eliminate any unwanted speaker echo and background sounds "
 "coming from your avatar when you are not talking."
 msgstr ""
+"Также вы можете попробовать использовать функцию `\"нажми и говори\" (push-"
+"to-talk) <#enable-push-to-talk-ptt>`_ , чтобы полностью убрать любое "
+"нежелательное эхо от динамика и фоновые звуки, когда вы не говорите."
 
 #: ../../source/explore/get-started/setup-audio.rst:35
 msgid "To change your audio devices:"
-msgstr ""
+msgstr "Чтобы изменить ваши аудиоустройства:"
 
 #: ../../source/explore/get-started/setup-audio.rst:37
 #: ../../source/explore/get-started/setup-audio.rst:87
 #: ../../source/explore/get-started/setup-audio.rst:105
 #: ../../source/explore/get-started/setup-audio.rst:117
 msgid "From the Tablet or HUD, click **Audio**."
-msgstr ""
+msgstr "В Планшете или в HUD нажмите **Audio**."
 
 #: ../../source/explore/get-started/setup-audio.rst:38
 msgid "Choose your desired input device."
-msgstr ""
+msgstr "Выберите нужное устройство ввода."
 
 #: ../../source/explore/get-started/setup-audio.rst:39
 msgid "Choose your desired output device."
-msgstr ""
+msgstr "Выберите нужное устройство вывода."
 
 #: ../../source/explore/get-started/setup-audio.rst:43
 msgid "Using Bluetooth Headsets"
-msgstr ""
+msgstr "Использование Bluetooth гарнитуры"
 
 #: ../../source/explore/get-started/setup-audio.rst:45
 msgid ""
@@ -14537,6 +14553,11 @@ msgid ""
 "connection. On a 2.4Ghz connection, you may experience audio breakup and "
 "occasional disconnects."
 msgstr ""
+"С Overte можно использовать Bluetooth-гарнитуры, например AirPods. Однако "
+"следует учитывать, что у них есть ограничения, и они могут работать не во "
+"всех условиях. При использовании Wi-Fi убедитесь, что вы используете Wi-Fi "
+"соединение 5 ГГц. При соединении 2,4 ГГц возможны прерывания звука и "
+"периодические разрывы связи."
 
 #: ../../source/explore/get-started/setup-audio.rst:47
 msgid ""
@@ -14544,6 +14565,8 @@ msgid ""
 "audio at the same time as microphone input. Therefore, you have two "
 "options:"
 msgstr ""
+"К сожалению, Bluetooth-аудиоустройства в настоящее время не поддерживают "
+"стереовход. Поэтому у вас есть два варианта:"
 
 #: ../../source/explore/get-started/setup-audio.rst:49
 msgid ""
@@ -14551,6 +14574,9 @@ msgid ""
 "microphone for input. This allows you to take advantage of the stereo "
 "audio at a high quality."
 msgstr ""
+"Использовать Bluetooth-гарнитуру только в качестве устройства вывода, а для "
+"ввода использовать другой микрофон. Это позволит вам воспользоваться "
+"преимуществами стереозвука."
 
 #: ../../source/explore/get-started/setup-audio.rst:50
 msgid ""
@@ -14558,10 +14584,12 @@ msgid ""
 "only experience mono sound at a reduced quality, rather than Overte's "
 "stereo audio."
 msgstr ""
+"Использовать встроенный микрофон Bluetooth-гарнитуры. В этом случае другие "
+"пользователи будут слышать только монофонический звук, а не стерео."
 
 #: ../../source/explore/get-started/setup-audio.rst:54
 msgid "Acoustic Echo Cancellation"
-msgstr ""
+msgstr "Акустическое эхоподавление"
 
 #: ../../source/explore/get-started/setup-audio.rst:56
 msgid ""
@@ -14571,6 +14599,10 @@ msgid ""
 "microphone and speakers (i.e. an \"open mic\"), rather than a detached "
 "headset."
 msgstr ""
+"Акустическое эхо — это процесс, при котором звуки из ваших динамиков "
+"улавливаются и передаются микрофоном, вызывая эффект эха. Это часто "
+"происходит при использовании Overte со встроенным микрофоном и динамиками "
+"ноутбука (т.е. \"открытый микрофон\"), а не с отдельной гарнитурой."
 
 #: ../../source/explore/get-started/setup-audio.rst:58
 msgid ""
@@ -14579,22 +14611,33 @@ msgid ""
 "default, acoustic echo cancellation is turned on, and you can turn it off"
 " in the **Audio** app."
 msgstr ""
+"\"Акустическое эхоподавление\" — это технология, которая улучшает качество "
+"голоса, предотвращая эхо, возникающее при использовании открытого микрофона. "
+"По умолчанию акустическое эхоподавление включено, и вы можете отключить его "
+"в приложении **Audio**."
 
 #: ../../source/explore/get-started/setup-audio.rst:60
 msgid ""
 "Acoustic echo cancellation will not run when using input devices with "
 "high sample rates (greater than 96khz) or more than 2 channels."
 msgstr ""
+"Акустическое эхоподавление не будет работать при использовании входных "
+"устройств с высокой частотой дискретизации (более 96 кГц) или более чем "
+"двумя каналами."
 
 #: ../../source/explore/get-started/setup-audio.rst:62
 msgid "For best performance with open mic setups, ensure that you:"
 msgstr ""
+"Для достижения наилучших результатов при использовании открытых микрофонов "
+"убедитесь, что:"
 
 #: ../../source/explore/get-started/setup-audio.rst:64
 msgid ""
 "Disable any processing and effects on the input and output devices. This "
 "includes:"
 msgstr ""
+"Отключена любая обработка и эффекты на входных и выходных устройствах. Это "
+"включает в себя:"
 
 #: ../../source/explore/get-started/setup-audio.rst:66
 msgid ""
@@ -14602,24 +14645,29 @@ msgid ""
 "<https://support.microsoft.com/en-us/topic/disable-audio-enhancements-"
 "0ec686c4-8d79-4588-b7e7-9287dd296f72>`_ for instructions."
 msgstr ""
+"На Windows: Отключите все 'Улучшения'; смотрите `Поддержка Microsoft, раздел "
+"<https://support.microsoft.com/en-us/topic/disable-audio-enhancements-"
+"0ec686c4-8d79-4588-b7e7-9287dd296f72>`_ ."
 
 #: ../../source/explore/get-started/setup-audio.rst:68
 msgid ""
 "Lower the microphone's physical gain setting to approximately 3/4 of the "
 "maximum"
-msgstr ""
+msgstr "Уменьшите усиление микрофона примерно до 3/4 от максимума"
 
 #: ../../source/explore/get-started/setup-audio.rst:69
 msgid ""
 "Lower the speaker's physical volume level to approximately 3/4 of the "
 "maximum"
-msgstr ""
+msgstr "Уменьшите громкость динамиков примерно до 3/4 от максимума"
 
 #: ../../source/explore/get-started/setup-audio.rst:70
 msgid ""
 "If you are not using your laptop's audio devices, move and point the "
 "microphone away from the speakers"
 msgstr ""
+"Если вы не используете аудиоустройства ноутбука, переместите микрофон и "
+"направьте его в сторону от динамиков"
 
 #: ../../source/explore/get-started/setup-audio.rst:72
 msgid ""
@@ -14629,24 +14677,29 @@ msgid ""
 " if you hear a little bit of echoing...it will lessen as the technology "
 "learns your voice and the voices of the people around you!"
 msgstr ""
+"Технология акустического подавления эха улавливает звуки вокруг вас и "
+"пытается идентифицировать эхо при его появлении. Это означает, что со "
+"временем она будет работать более точно. Поэтому не расстраивайтесь, если "
+"услышите небольшое эхо... оно уменьшится по мере того, как технология будет "
+"обучаться распознавать ваш голос и голоса людей вокруг!"
 
 #: ../../source/explore/get-started/setup-audio.rst:74
 msgid "To speed up this \"learning\" process, you can:"
-msgstr ""
+msgstr "Чтобы ускорить этот процесс \"обучения\":"
 
 #: ../../source/explore/get-started/setup-audio.rst:76
 msgid "Avoid turning your avatar while talking"
-msgstr ""
+msgstr "Не поворачивайте аватара во время разговора"
 
 #: ../../source/explore/get-started/setup-audio.rst:77
 msgid ""
 "Leave your microphone muted while another person talks for 10 seconds at "
 "a time"
-msgstr ""
+msgstr "Отключайте микрофон, пока другой человек говорит больше 10 секунд"
 
 #: ../../source/explore/get-started/setup-audio.rst:81
 msgid "Test Your Audio Devices"
-msgstr ""
+msgstr "Проверка аудиоустройств"
 
 #: ../../source/explore/get-started/setup-audio.rst:83
 msgid ""
@@ -14657,6 +14710,12 @@ msgid ""
 "word you said! The good news is that you can test your audio setup to "
 "make sure that both your input and output devices are working correctly."
 msgstr ""
+"Звук является неотъемлемой частью социального VR, поэтому, конечно же, мы "
+"хотим убедиться, что ваши устройства работают правильно и что вас слышат "
+"все! Нет ничего более раздражающего, чем подойти к друзьям в виртуальном "
+"мире и обнаружить, что они не расслышали ничего, что вы сказали! Не страшно, "
+"вы можете проверить свою аудиосистему и убедиться в правильной работе как "
+"аудиоустройств ввода и вывода."
 
 #: ../../source/explore/get-started/setup-audio.rst:85
 msgid ""
@@ -14664,6 +14723,9 @@ msgid ""
 "heading back to the Tutorial place prior to checking your voice input if "
 "you do not want others to hear your microphone check."
 msgstr ""
+"Для 'Проверки голоса' необходимо включить микрофон (снять с mute)!Если вы не "
+"хотите, чтобы другие слышали проверку микрофона, рекомендуем сначала "
+"вернуться в Место \"Обучение\" (Tutorial)."
 
 #: ../../source/explore/get-started/setup-audio.rst:88
 msgid ""
@@ -14672,12 +14734,17 @@ msgid ""
 "output device. Make any adjustments to your input device to achieve your "
 "desired sound."
 msgstr ""
+"Нажмите 'Проверка голоса', чтобы проверить устройство ввода. Говорите в "
+"микрофон, и звук будет воспроизводиться через выбранное устройство вывода. "
+"Сделайте необходимые настройки, чтобы добиться желаемого звучания."
 
 #: ../../source/explore/get-started/setup-audio.rst:89
 msgid ""
 "Click 'Test Your Sound' to test your output device. Adjust the headset "
 "and/or application volume until the sound is a comfortable volume."
 msgstr ""
+"Нажмите 'Проверка звука', чтобы проверить устройство вывода. Отрегулируйте "
+"громкость гарнитуры и/или приложения до комфортного уровня."
 
 #: ../../source/explore/get-started/setup-audio.rst:93
 msgid "Adjust In-World Volume"
