@@ -9,19 +9,18 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Overte Docs\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-03-20 17:11+0000\n"
+"POT-Creation-Date: 2026-12-18 20:38+0000\n"
 "PO-Revision-Date: 2026-12-13 09:36+0000\n"
 "Last-Translator: Pavel Volkov <plvolkov14@gmail.com>\n"
-"Language-Team: Russian <https://weblate.overte.org/projects/overte/overte-"
-"documentation/ru/>\n"
 "Language: ru\n"
+"Language-Team: Russian <https://weblate.overte.org/projects/overte"
+"/overte-documentation/ru/>\n"
 "Plural-Forms: nplurals=3; plural=n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
 "n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: Weblate 2026.12.1\n"
-"Generated-By: Babel 2.18.0\n"
+"Generated-By: Babel 2.19.0\n"
 
 #: ../../source/contribute.rst:5
 msgid "Contribute"
@@ -37,11 +36,11 @@ msgid ""
 "contribute to the various parts that make up Overte."
 msgstr ""
 "Overte - проект с открытым исходным кодом, так весь код и документация "
-"доступны для вас. Также вы можете помочь в развитии метавселенной вместе с "
-"нами! Наш основной `git репозиторий <https://github.com/overte-org/overte>`_ "
-"содержит исходный код многих компонентов нашего программного обеспечения для "
-"создания виртуальных миров. Есть много способов принять участие в разработке "
-"различных частей Overte."
+"доступны для вас. Также вы можете помочь в развитии метавселенной вместе "
+"с нами! Наш основной `git репозиторий <https://github.com/overte-"
+"org/overte>`_ содержит исходный код многих компонентов нашего "
+"программного обеспечения для создания виртуальных миров. Есть много "
+"способов принять участие в разработке различных частей Overte."
 
 #: ../../source/contribute.rst:11
 #, fuzzy
@@ -10354,8 +10353,8 @@ msgid "Create an Installer"
 msgstr ""
 
 #: ../../source/developer.rst:11
-#: ../../source/developer/build/BUILD_LINUX.md:139
-#: ../../source/developer/build/BUILD_LINUX.md:162
+#: ../../source/developer/build/BUILD_LINUX.md:144
+#: ../../source/developer/build/BUILD_LINUX.md:167
 #: ../../source/developer/interface.rst:3
 msgid "Interface"
 msgstr "Интерфейс"
@@ -10779,7 +10778,7 @@ msgid ""
 msgstr ""
 
 #: ../../source/developer/INSTALLER.md:154
-#: ../../source/developer/build/BUILD_LINUX.md:130
+#: ../../source/developer/build/BUILD_LINUX.md:135
 msgid "Server"
 msgstr ""
 
@@ -10979,7 +10978,7 @@ msgid "The following are the guides for building Overte from source."
 msgstr ""
 
 #: ../../source/developer/build/BUILD.md:10
-msgid "*Last Updated on 2025-03-17*"
+msgid "*Last Updated on 2026-07-29*"
 msgstr ""
 
 #: ../../source/developer/build/BUILD.md:12
@@ -11102,25 +11101,25 @@ msgstr ""
 msgid "Possible CMake Variables"
 msgstr ""
 
-#: ../../source/developer/build/BUILD.md:96
+#: ../../source/developer/build/BUILD.md:98
 msgid "Generate Files"
 msgstr ""
 
-#: ../../source/developer/build/BUILD.md:103
+#: ../../source/developer/build/BUILD.md:105
 msgid ""
 "If CMake gives you the same error message repeatedly after the build "
 "fails, try removing `CMakeCache.txt`."
 msgstr ""
 
-#: ../../source/developer/build/BUILD.md:105
+#: ../../source/developer/build/BUILD.md:107
 msgid "Finding Dependencies"
 msgstr ""
 
-#: ../../source/developer/build/BUILD.md:107
+#: ../../source/developer/build/BUILD.md:109
 msgid "The following applies for dependencies we do not grab via Conan."
 msgstr ""
 
-#: ../../source/developer/build/BUILD.md:109
+#: ../../source/developer/build/BUILD.md:111
 msgid ""
 "You can point our [CMake find modules](https://github.com/overte-"
 "org/overte/tree/master/cmake/modules) to the correct version of "
@@ -11128,74 +11127,74 @@ msgid ""
 "location of the correct version of the dependency."
 msgstr ""
 
-#: ../../source/developer/build/BUILD.md:111
+#: ../../source/developer/build/BUILD.md:113
 msgid ""
 "In the examples below the variable $NAME would be replaced by the name of"
 " the dependency in uppercase, and $name would be replaced by the name of "
 "the dependency in lowercase (ex: OPENSSL_ROOT_DIR, openssl)."
 msgstr ""
 
-#: ../../source/developer/build/BUILD.md:113
+#: ../../source/developer/build/BUILD.md:115
 msgid ""
 "$NAME_ROOT_DIR - pass this variable to Cmake with the -DNAME_ROOT_DIR= "
 "flag when running Cmake to generate build files"
 msgstr ""
 
-#: ../../source/developer/build/BUILD.md:114
+#: ../../source/developer/build/BUILD.md:116
 msgid "$NAME_ROOT_DIR - set this variable in your ENV"
 msgstr ""
 
-#: ../../source/developer/build/BUILD.md:115
+#: ../../source/developer/build/BUILD.md:117
 msgid ""
 "HIFI_LIB_DIR - set this variable in your ENV to your Overte lib folder, "
 "should contain a folder '$name'"
 msgstr ""
 
-#: ../../source/developer/build/BUILD.md:117
+#: ../../source/developer/build/BUILD.md:119
 msgid "Optional Components"
 msgstr ""
 
-#: ../../source/developer/build/BUILD.md:119
+#: ../../source/developer/build/BUILD.md:121
 msgid "Build Options"
 msgstr ""
 
-#: ../../source/developer/build/BUILD.md:121
+#: ../../source/developer/build/BUILD.md:123
 msgid "The following build options can be used when running CMake"
 msgstr ""
 
-#: ../../source/developer/build/BUILD.md:123
+#: ../../source/developer/build/BUILD.md:125
 msgid "OVERTE_BUILD_CLIENT"
 msgstr ""
 
-#: ../../source/developer/build/BUILD.md:124
+#: ../../source/developer/build/BUILD.md:126
 msgid "OVERTE_BUILD_SERVER"
 msgstr ""
 
-#: ../../source/developer/build/BUILD.md:125
+#: ../../source/developer/build/BUILD.md:127
 msgid "OVERTE_BUILD_TESTS"
 msgstr ""
 
-#: ../../source/developer/build/BUILD.md:126
+#: ../../source/developer/build/BUILD.md:128
 msgid "OVERTE_BUILD_TOOLS"
 msgstr ""
 
-#: ../../source/developer/build/BUILD.md:128
+#: ../../source/developer/build/BUILD.md:130
 msgid "Developer Build Options"
 msgstr ""
 
-#: ../../source/developer/build/BUILD.md:130
+#: ../../source/developer/build/BUILD.md:132
 msgid "OVERTE_RENDERING_BACKEND"
 msgstr ""
 
-#: ../../source/developer/build/BUILD.md:131
+#: ../../source/developer/build/BUILD.md:133
 msgid "OVERTE_DISABLE_QML"
 msgstr ""
 
-#: ../../source/developer/build/BUILD.md:133
+#: ../../source/developer/build/BUILD.md:135
 msgid "Devices"
 msgstr ""
 
-#: ../../source/developer/build/BUILD.md:135
+#: ../../source/developer/build/BUILD.md:137
 msgid ""
 "You can support external input/output devices such as Leap Motion, MIDI, "
 "and more by adding each individual SDK in the visible building path. "
@@ -11585,7 +11584,7 @@ msgid "Open Task Manager and close any running Clang / Gradle processes"
 msgstr ""
 
 #: ../../source/developer/build/BUILD_LINUX.md:10
-msgid "*Last Updated on 2026-04-16*"
+msgid "*Last Updated on 2026-07-17*"
 msgstr ""
 
 #: ../../source/developer/build/BUILD_LINUX.md:12
@@ -11670,133 +11669,136 @@ msgid "Then run `glxinfo | grep \"OpenGL version\"`."
 msgstr ""
 
 #: ../../source/developer/build/BUILD_LINUX.md:52
+msgid "Qt5 source package:"
+msgstr ""
+
+#: ../../source/developer/build/BUILD_LINUX.md:57
 msgid "Extra dependencies to compile Interface on a server"
 msgstr ""
 
-#: ../../source/developer/build/BUILD_LINUX.md:53
+#: ../../source/developer/build/BUILD_LINUX.md:58
 msgid "Install the following:"
 msgstr ""
 
-#: ../../source/developer/build/BUILD_LINUX.md:58
+#: ../../source/developer/build/BUILD_LINUX.md:63
 msgid "Misc dependencies:"
 msgstr ""
 
-#: ../../source/developer/build/BUILD_LINUX.md:63
+#: ../../source/developer/build/BUILD_LINUX.md:68
 msgid "Install Python 3 and required packages:"
 msgstr ""
 
-#: ../../source/developer/build/BUILD_LINUX.md:68
+#: ../../source/developer/build/BUILD_LINUX.md:73
 msgid "Install Node.js as it is required to build the jsdoc documentation:"
 msgstr ""
 
-#: ../../source/developer/build/BUILD_LINUX.md:73
+#: ../../source/developer/build/BUILD_LINUX.md:78
 msgid "Get code and checkout the branch you need"
 msgstr ""
 
-#: ../../source/developer/build/BUILD_LINUX.md:75
+#: ../../source/developer/build/BUILD_LINUX.md:80
 msgid "Clone this repository:"
 msgstr ""
 
-#: ../../source/developer/build/BUILD_LINUX.md:80
+#: ../../source/developer/build/BUILD_LINUX.md:85
 msgid "Then checkout the master branch with:"
 msgstr ""
 
-#: ../../source/developer/build/BUILD_LINUX.md:85
+#: ../../source/developer/build/BUILD_LINUX.md:90
 msgid "If you need a different branch, you can get a list of all tags with:"
 msgstr ""
 
-#: ../../source/developer/build/BUILD_LINUX.md:91
+#: ../../source/developer/build/BUILD_LINUX.md:96
 msgid "Prepare conan"
 msgstr ""
 
-#: ../../source/developer/build/BUILD_LINUX.md:93
+#: ../../source/developer/build/BUILD_LINUX.md:98
 msgid "The next step is setting up conan"
 msgstr ""
 
-#: ../../source/developer/build/BUILD_LINUX.md:95
+#: ../../source/developer/build/BUILD_LINUX.md:100
 msgid "First, create a conan profile"
 msgstr ""
 
-#: ../../source/developer/build/BUILD_LINUX.md:100
+#: ../../source/developer/build/BUILD_LINUX.md:105
 msgid "Next, add the overte remote to conan"
 msgstr ""
 
-#: ../../source/developer/build/BUILD_LINUX.md:105
+#: ../../source/developer/build/BUILD_LINUX.md:110
 msgid "Let conan automatically install the required system packages"
 msgstr ""
 
-#: ../../source/developer/build/BUILD_LINUX.md:110
+#: ../../source/developer/build/BUILD_LINUX.md:115
 msgid ""
 "If you don't do this, Conan will still complain if it notices system "
 "packages being missing, so you can manually install them."
 msgstr ""
 
-#: ../../source/developer/build/BUILD_LINUX.md:112
+#: ../../source/developer/build/BUILD_LINUX.md:117
 msgid "Compiling"
 msgstr ""
 
-#: ../../source/developer/build/BUILD_LINUX.md:114
+#: ../../source/developer/build/BUILD_LINUX.md:119
 msgid "Install the dependencies with conan"
 msgstr ""
 
-#: ../../source/developer/build/BUILD_LINUX.md:120
+#: ../../source/developer/build/BUILD_LINUX.md:125
 msgid ""
-"If you want to build Debug or RelWithDebInfo versions, change the "
-"`build_type` to `Debug` or `RelWithDebInfo` and run the command again. "
-"E.g.:"
+"If you want to build Debug or Release versions, change the `build_type` "
+"to `Debug` or `Release` and run the command again. E.g.:"
 msgstr ""
 
-#: ../../source/developer/build/BUILD_LINUX.md:125
+#: ../../source/developer/build/BUILD_LINUX.md:130
 msgid "Prepare ninja files:"
 msgstr ""
 
-#: ../../source/developer/build/BUILD_LINUX.md:132
+#: ../../source/developer/build/BUILD_LINUX.md:137
 msgid "To compile the Domain server:"
 msgstr ""
 
-#: ../../source/developer/build/BUILD_LINUX.md:137
+#: ../../source/developer/build/BUILD_LINUX.md:142
 msgid "*Note: For a server, it is not necessary to compile the Interface.*"
 msgstr ""
 
-#: ../../source/developer/build/BUILD_LINUX.md:141
+#: ../../source/developer/build/BUILD_LINUX.md:146
 msgid "To compile the Interface client:"
 msgstr ""
 
-#: ../../source/developer/build/BUILD_LINUX.md:146
+#: ../../source/developer/build/BUILD_LINUX.md:151
 msgid "Running the software"
 msgstr ""
 
-#: ../../source/developer/build/BUILD_LINUX.md:148
+#: ../../source/developer/build/BUILD_LINUX.md:153
 msgid "Domain server"
 msgstr ""
 
-#: ../../source/developer/build/BUILD_LINUX.md:150
+#: ../../source/developer/build/BUILD_LINUX.md:155
 msgid "Running Domain server:"
 msgstr ""
 
-#: ../../source/developer/build/BUILD_LINUX.md:155
+#: ../../source/developer/build/BUILD_LINUX.md:160
 msgid "Assignment clients"
 msgstr "Клиенты заданий"
 
-#: ../../source/developer/build/BUILD_LINUX.md:157
+#: ../../source/developer/build/BUILD_LINUX.md:162
 msgid "Running assignment client:"
 msgstr ""
 
-#: ../../source/developer/build/BUILD_LINUX.md:164
+#: ../../source/developer/build/BUILD_LINUX.md:169
 msgid "Running Interface:"
 msgstr ""
 
-#: ../../source/developer/build/BUILD_LINUX.md:169
+#: ../../source/developer/build/BUILD_LINUX.md:174
 msgid ""
 "Go to \"localhost\" in the running Interface to visit your newly launched"
 " Domain server."
 msgstr ""
 
-#: ../../source/developer/build/BUILD_LINUX.md:171
+#: ../../source/developer/build/BUILD_LINUX.md:176
 msgid "Unit Testing"
 msgstr ""
 
-#: ../../source/developer/build/BUILD_LINUX.md:173
+#: ../../source/developer/build/BUILD_LINUX.md:178
 msgid ""
 "Overte contains some unit tests based on the Qt Test API. Using them for "
 "developing changes and improvements is highly encouraged. They're also "
@@ -11804,33 +11806,33 @@ msgid ""
 "`interface` binary is far too big to run under Valgrind."
 msgstr ""
 
-#: ../../source/developer/build/BUILD_LINUX.md:175
+#: ../../source/developer/build/BUILD_LINUX.md:180
 msgid ""
 "To build the tests, first run CMake with the `-DOVERTE_BUILD_TESTS=ON` "
 "argument, eg:"
 msgstr ""
 
-#: ../../source/developer/build/BUILD_LINUX.md:179
+#: ../../source/developer/build/BUILD_LINUX.md:184
 msgid ""
 "The tests are still not built by default, the test target has to be built"
 " with:"
 msgstr ""
 
-#: ../../source/developer/build/BUILD_LINUX.md:183
+#: ../../source/developer/build/BUILD_LINUX.md:188
 msgid ""
 "The tests will be generated under the `tests/` directory, grouped by "
 "category. To run all of them, use the `test` target. This produces a test"
 " summary of pass/fail results."
 msgstr ""
 
-#: ../../source/developer/build/BUILD_LINUX.md:188
+#: ../../source/developer/build/BUILD_LINUX.md:193
 msgid ""
 "To run just one, go into the corresponding directory and run the binary. "
 "This will produce a more detailed output, which can be useful for "
 "debugging."
 msgstr ""
 
-#: ../../source/developer/build/BUILD_LINUX.md:193
+#: ../../source/developer/build/BUILD_LINUX.md:198
 #, python-brace-format
 msgid ""
 "For developing new tests, see the [Qt Test "
@@ -11996,7 +11998,7 @@ msgid ""
 msgstr ""
 
 #: ../../source/developer/build/BUILD_WIN.md:10
-msgid "*Last Updated on 2025-08-01*"
+msgid "*Last Updated on 2026-07-15*"
 msgstr ""
 
 #: ../../source/developer/build/BUILD_WIN.md:12
@@ -12782,11 +12784,11 @@ msgid ""
 "visited Overte before, you will return to the location where you last "
 "visited."
 msgstr ""
-"Если вы впервые в Overte, то начнете с локального учебного пространства, где "
-"сможете поэкспериментировать с элементами управления и изучить интерфейс. "
-"Когда вы будете готовы, попробуйте отправится в другие домены с помощью "
-"приложения \"Места\" и пообщаться с людьми. Если вы уже посещали Overte, вы "
-"вернетесь в то место, где были в последний раз."
+"Если вы впервые в Overte, то начнете с локального учебного пространства, "
+"где сможете поэкспериментировать с элементами управления и изучить "
+"интерфейс. Когда вы будете готовы, попробуйте отправится в другие домены "
+"с помощью приложения \"Места\" и пообщаться с людьми. Если вы уже "
+"посещали Overte, вы вернетесь в то место, где были в последний раз."
 
 #: ../../source/explore.rst:9
 msgid "Throughout this chapter, learn how to make the most of your exploration:"
@@ -12897,8 +12899,9 @@ msgid ""
 "become familiar with the application, so you can begin making friends and"
 " exploring."
 msgstr ""
-"Начать работу совсем несложно. В этом разделе вы познакомитесь с приложением "
-"— сможете завести друзей и начать исследовать его возможности."
+"Начать работу совсем несложно. В этом разделе вы познакомитесь с "
+"приложением — сможете завести друзей и начать исследовать его "
+"возможности."
 
 #: ../../source/explore/get-started/adjust-settings.rst:5
 msgid ""
@@ -13260,8 +13263,8 @@ msgid ""
 "This page shows how different parts of the system work together to give "
 "you the best VR experience."
 msgstr ""
-"В этом разделе показано, как различные части системы взаимодействуют, чтобы "
-"обеспечить вам наилучшее VR-погружение."
+"В этом разделе показано, как различные части системы взаимодействуют, "
+"чтобы обеспечить вам наилучшее VR-погружение."
 
 #: ../../source/explore/get-started/architecture.rst:12
 msgid "Architecture Overview"
@@ -13272,8 +13275,9 @@ msgid ""
 "Overte's architecture consists of the following components that work "
 "together and send data to each other for your VR experience."
 msgstr ""
-"Архитектура Overte состоит из следующих компонентов, которые взаимодействуют "
-"друг с другом и обмениваются данными, для вашего погружения в VR."
+"Архитектура Overte состоит из следующих компонентов, которые "
+"взаимодействуют друг с другом и обмениваются данными, для вашего "
+"погружения в VR."
 
 #: ../../source/explore/get-started/architecture.rst:16
 msgid ""
@@ -13282,9 +13286,9 @@ msgid ""
 "`attend live events <../socialize.html#attend-live-events>`_ and more."
 msgstr ""
 "`Интерфейс Overte`_ отвечает за вашу VR-среду. С его помощью вы можете "
-":doc:`посещать миры (Места) <../travel>`, :doc:`знакомиться <../socialize>`, "
-"`ходить на живые мероприятия <../socialize.html#attend-live-events>`_ и "
-"многое другое."
+":doc:`посещать миры (Места) <../travel>`, :doc:`знакомиться "
+"<../socialize>`, `ходить на живые мероприятия <../socialize.html#attend-"
+"live-events>`_ и многое другое."
 
 #: ../../source/explore/get-started/architecture.rst:17
 msgid ""
@@ -13304,9 +13308,9 @@ msgid ""
 "of these services is maintained by Overte so that you can sign in and "
 "move seamlessly between places."
 msgstr ""
-"`Глобальные сервисы`_ соединяют все серверы вместе. Экземпляры этих сервисов "
-"поддерживаются Overte, чтобы вы могли беспрепятственно входить в систему и "
-"перемещаться между местами."
+"`Глобальные сервисы`_ соединяют все серверы вместе. Экземпляры этих "
+"сервисов поддерживаются Overte, чтобы вы могли беспрепятственно входить в"
+" систему и перемещаться между местами."
 
 #: ../../source/explore/get-started/architecture.rst:24
 msgid "Overte Interface"
@@ -13320,8 +13324,8 @@ msgid ""
 "with the `domain server`_ that is hosting the virtual world, alongside "
 "any `global services`_."
 msgstr ""
-"Интерфейс Overte (или просто 'Interface') — это основной пользовательский "
-"интерфейс в Overte. Он используется для путешествия в метавселенной и "
+"Интерфейс Overte (или просто 'Interface') — это основной пользовательский"
+" интерфейс в Overte. Он используется для путешествия в метавселенной и "
 "взаимодействия с людьми со всего мира. При входе в домен ваш Интерфейс "
 "подключается `серверу домена`_ , на котором размещен виртуальный мир, а "
 "также ко всем `глобальным сервисам`_."
@@ -13331,8 +13335,8 @@ msgid ""
 "You can download and use the Interface on your computer. See `Install "
 "Overte <install.html>`_."
 msgstr ""
-"Вы можете загрузить и использовать Интерфейс на своем компьютере. Смотрите "
-"`Установка Overte <install.html>`_."
+"Вы можете загрузить и использовать Интерфейс на своем компьютере. "
+"Смотрите `Установка Overte <install.html>`_."
 
 #: ../../source/explore/get-started/architecture.rst:34
 msgid "Physics Engine"
@@ -13347,10 +13351,10 @@ msgid ""
 "collide, their movements are computed by the physics engine."
 msgstr ""
 "Ваше погружение в VR не будет реалистичным без физики. Overte включает в "
-"себя `физический движок <http://bulletphysics.org>`_ , который моделирует "
-"поведение объектов в соответствии с законами Ньютона. Когда объект падает на "
-"землю и отскакивает, или когда два или более объекта сталкиваются, их "
-"движения вычисляются физическим движком."
+"себя `физический движок <http://bulletphysics.org>`_ , который моделирует"
+" поведение объектов в соответствии с законами Ньютона. Когда объект "
+"падает на землю и отскакивает, или когда два или более объекта "
+"сталкиваются, их движения вычисляются физическим движком."
 
 #: ../../source/explore/get-started/architecture.rst:38
 msgid ""
@@ -13359,8 +13363,8 @@ msgid ""
 "entire domain."
 msgstr ""
 "Каждый Интерфейс использует свой собственный физический движок, а сервер "
-"объектов координирует результаты для обеспечения согласованной симуляции на "
-"всем домене."
+"объектов координирует результаты для обеспечения согласованной симуляции "
+"на всем домене."
 
 #: ../../source/explore/get-started/architecture.rst:44
 msgid ""
@@ -13370,11 +13374,11 @@ msgid ""
 "to visit a domain, just like you would need a web address to visit a "
 "website."
 msgstr ""
-"Домен — это пространственная симуляция в Overte, которую вы можете посетить. "
-"Он обрабатывается набором программ на одном или нескольких компьютерах. "
-"Чтобы зайти в него, нужно знать :doc:`имя места <../../host/configure-"
-"settings/place-setting>`, размещённого на этом домене, — так же, как для "
-"сайта нужен веб-адрес."
+"Домен — это пространственная симуляция в Overte, которую вы можете "
+"посетить. Он обрабатывается набором программ на одном или нескольких "
+"компьютерах. Чтобы зайти в него, нужно знать :doc:`имя места <../../host"
+"/configure-settings/place-setting>`, размещённого на этом домене, — так "
+"же, как для сайта нужен веб-адрес."
 
 #: ../../source/explore/get-started/architecture.rst:46
 msgid ""
@@ -13385,12 +13389,12 @@ msgid ""
 "as audio, entities, and avatars. Everything that you see, hear, and do in"
 " your domain is managed by the server stack."
 msgstr ""
-"Вы можете :doc:`создать свой домен <../../host/server-setup>` и разместить "
-"его на своем компьютере или на облачном сервере, чтобы сделать его доступным "
-"для других пользователей. Серверный стек вашего домена — это набор "
-"компонентов, которые моделируют и управляют различными аспектами домена, "
-"такими как звук, объекты и аватары. Все, что вы видите, слышите и делаете в "
-"вашем домене, управляется серверным стеком."
+"Вы можете :doc:`создать свой домен <../../host/server-setup>` и "
+"разместить его на своем компьютере или на облачном сервере, чтобы сделать"
+" его доступным для других пользователей. Серверный стек вашего домена — "
+"это набор компонентов, которые моделируют и управляют различными "
+"аспектами домена, такими как звук, объекты и аватары. Все, что вы видите,"
+" слышите и делаете в вашем домене, управляется серверным стеком."
 
 #: ../../source/explore/get-started/architecture.rst:52
 msgid "Server Stack"
@@ -13403,10 +13407,11 @@ msgid ""
 "Assignment Clients, because from the perspective of the domain server, "
 "they are clients that take on different roles."
 msgstr ""
-"Сервер домена (Domain server) находится на вершине этого стека. Его задача — "
-"распределять задания между остальными компонентами. Эти компоненты "
-"называются Клиенты заданий (Assignment Clients) , потому что с точки зрения "
-"сервера домена они являются клиентами, которые берут на себя различные роли."
+"Сервер домена (Domain server) находится на вершине этого стека. Его "
+"задача — распределять задания между остальными компонентами. Эти "
+"компоненты называются Клиенты заданий (Assignment Clients) , потому что с"
+" точки зрения сервера домена они являются клиентами, которые берут на "
+"себя различные роли."
 
 #: ../../source/explore/get-started/architecture.rst:56
 msgid ""
@@ -13419,13 +13424,13 @@ msgid ""
 "client can function as one of the six types mentioned. The domain server "
 "determines which assignment client functions as which mixer."
 msgstr ""
-"Стек сервера управляет не только тем, каким ваш домен видите вы, но и тем, "
-"каким его видят все, кто его посещает. То есть сервер домена раздаёт задания "
-"на симуляцию и передаёт подключающимся интерфейсным клиентам IP-адреса "
-"исполнителей этих заданий. Сервер домена представляет собой единый "
-"исполняемый файл, который запускает клиенты заданий, которые по запросу "
-"становятся различными микшерами. Каждый клиент заданий может работать как "
-"один из шести типов. Тип микшера определяет сервер домена."
+"Стек сервера управляет не только тем, каким ваш домен видите вы, но и "
+"тем, каким его видят все, кто его посещает. То есть сервер домена раздаёт"
+" задания на симуляцию и передаёт подключающимся интерфейсным клиентам "
+"IP-адреса исполнителей этих заданий. Сервер домена представляет собой "
+"единый исполняемый файл, который запускает клиенты заданий, которые по "
+"запросу становятся различными микшерами. Каждый клиент заданий может "
+"работать как один из шести типов. Тип микшера определяет сервер домена."
 
 #: ../../source/explore/get-started/architecture.rst:60
 msgid "Assignment Clients"
@@ -13437,9 +13442,9 @@ msgid ""
 "also communicate directly with the Interface clients connected to a "
 "domain. There are six types of assignment clients:"
 msgstr ""
-"Клиенты заданий, управляющие доменом, контролируют и регулируют различные "
-"его аспекты. Они также напрямую взаимодействуют с Интерфейсом пользователей, "
-"подключенных к домену. Существует шесть типов клиентов:"
+"Клиенты заданий, управляющие доменом, контролируют и регулируют различные"
+" его аспекты. Они также напрямую взаимодействуют с Интерфейсом "
+"пользователей, подключенных к домену. Существует шесть типов клиентов:"
 
 #: ../../source/explore/get-started/architecture.rst:67
 msgid "Avatar Mixer"
@@ -13453,9 +13458,9 @@ msgid ""
 "wearing a Head Mounted Display (HMD)."
 msgstr ""
 "Этот микшер отвечает за ваше виртуальное присутствие в любом домене. Он "
-"отслеживает ваше местоположение, используемый аватар и ваши перемещения по "
-"домену. Например, он отслеживает движения вашей головы при использовании "
-"шлема виртуальной реальности (HMD)."
+"отслеживает ваше местоположение, используемый аватар и ваши перемещения "
+"по домену. Например, он отслеживает движения вашей головы при "
+"использовании шлема виртуальной реальности (HMD)."
 
 #: ../../source/explore/get-started/architecture.rst:71
 msgid "Audio Mixer"
@@ -13468,10 +13473,10 @@ msgid ""
 "Audio mixer can customize a stereo mix for you based on your position "
 "relative to the audio source."
 msgstr ""
-"Сводит все звуки, будь то голос или окружающая среда. И делает это не только "
-"для аватаров, но и для всех объектов в домене. Микшер звука формирует для "
-"вас индивидуальный стереомикс — он зависит от того, где вы находитесь и где "
-"расположен источник звука."
+"Сводит все звуки, будь то голос или окружающая среда. И делает это не "
+"только для аватаров, но и для всех объектов в домене. Микшер звука "
+"формирует для вас индивидуальный стереомикс — он зависит от того, где вы "
+"находитесь и где расположен источник звука."
 
 #: ../../source/explore/get-started/architecture.rst:75
 msgid "Entity Server"
@@ -13485,9 +13490,9 @@ msgid ""
 "server, which in turn relays the information to all clients currently "
 "visiting the domain."
 msgstr ""
-"Отслеживает все объекты и их свойства в домене, от описания и положения до "
-"любых действий, который, в свою очередь, передает информацию интерфейсам "
-"всех пользователей на домене."
+"Отслеживает все объекты и их свойства в домене, от описания и положения "
+"до любых действий, который, в свою очередь, передает информацию "
+"интерфейсам всех пользователей на домене."
 
 #: ../../source/explore/get-started/architecture.rst:80
 msgid "Asset Server"
@@ -13513,10 +13518,10 @@ msgid ""
 "get your avatar to clap, or create a bowling alley, the Agent will "
 "execute it. It can see entities, avatars, and send audio."
 msgstr ""
-"Исполняет написанные пользователем программы на JavaScript. Если вы создали "
-"скрипт, чтобы ваш аватар хлопал в ладоши или чтобы создать боулинг-аллею, "
-"Агент выполнит его. Агент может \"видеть\" объекты и аватаров, а также "
-"воспроизводить звук."
+"Исполняет написанные пользователем программы на JavaScript. Если вы "
+"создали скрипт, чтобы ваш аватар хлопал в ладоши или чтобы создать "
+"боулинг-аллею, Агент выполнит его. Агент может \"видеть\" объекты и "
+"аватаров, а также воспроизводить звук."
 
 #: ../../source/explore/get-started/architecture.rst:86
 msgid "Messages Mixer"
@@ -13541,11 +13546,12 @@ msgid ""
 "different geographic regions of the domain."
 msgstr ""
 "Как правило, сервер домена управляет всеми этими компонентами: пятью "
-"выделенными клиентами заданий и необходимым количеством клиентских агентов. "
-"И все же, можно распределить эти клиенты по нескольким компьютерам и даже "
-"разделить каждую функцию между иерархией компонентов заданий, которые могут "
-"находиться на разных машинах. Например, для микширования звука в различных "
-"географических регионах домена можно использовать несколько аудиомикшеров."
+"выделенными клиентами заданий и необходимым количеством клиентских "
+"агентов. И все же, можно распределить эти клиенты по нескольким "
+"компьютерам и даже разделить каждую функцию между иерархией компонентов "
+"заданий, которые могут находиться на разных машинах. Например, для "
+"микширования звука в различных географических регионах домена можно "
+"использовать несколько аудиомикшеров."
 
 #: ../../source/explore/get-started/architecture.rst:94
 msgid "Global Services"
@@ -13995,10 +14001,11 @@ msgid ""
 " To set up your own domain on Linux, see: :doc:`Host a Domain from a "
 "Local or Cloud Linux Server <../../host/server-setup/linux-server>`."
 msgstr ""
-"Для Linux клиент Интерфейс предоставляется в виде AppImage. Для популярных "
-"дистрибутивов также есть отдельные пакеты сервера домена . Информацию о "
-"настройке собственного домена в Linux смотрите: :doc:`Размещение домена на "
-"локальном или облачном сервере Linux <../../host/server-setup/linux-server>`."
+"Для Linux клиент Интерфейс предоставляется в виде AppImage. Для "
+"популярных дистрибутивов также есть отдельные пакеты сервера домена . "
+"Информацию о настройке собственного домена в Linux смотрите: "
+":doc:`Размещение домена на локальном или облачном сервере Linux "
+"<../../host/server-setup/linux-server>`."
 
 #: ../../source/explore/get-started/install.rst:9
 msgid ""
@@ -14007,8 +14014,8 @@ msgid ""
 " from your own computer."
 msgstr ""
 "Для Windows установщик включает в себя как клиентский интерфейс, так и "
-"сервер домена, так что вы можете легко :doc:`размещать собственный контент "
-"<../../host>` прямо со своего компьютера."
+"сервер домена, так что вы можете легко :doc:`размещать собственный "
+"контент <../../host>` прямо со своего компьютера."
 
 #: ../../source/explore/get-started/install.rst:16
 msgid "System Requirements"
@@ -14031,7 +14038,8 @@ msgid "Windows 10 64-bit, or Windows 11 64-bit"
 msgstr "Windows 10 64-бит или Windows 11 64-бит"
 
 #: ../../source/explore/get-started/install.rst:23
-msgid "Ubuntu 20.04 64 bit, or most other modern Linux distributions"
+#, fuzzy
+msgid "Ubuntu 22.04 64 bit, or most other modern Linux distributions"
 msgstr "Ubuntu 20.04 64-бит или большинство других современных дистрибутивов Linux"
 
 #: ../../source/explore/get-started/install.rst:25
@@ -14104,9 +14112,9 @@ msgid ""
 "Internet speeds of at least **10 Mbit/s download** and **2 Mbit/s "
 "upload**."
 msgstr ""
-"Если вы используете Интерфейс только для путешествия по Overte, то скорость "
-"интернета должна быть не менее **10 Мбит/с входящий** и **2 Мбит/с "
-"исходящий**."
+"Если вы используете Интерфейс только для путешествия по Overte, то "
+"скорость интернета должна быть не менее **10 Мбит/с входящий** и **2 "
+"Мбит/с исходящий**."
 
 #: ../../source/explore/get-started/install.rst:47
 msgid ""
@@ -14116,11 +14124,11 @@ msgid ""
 "Mbit/s upload** per user if you host your assets on an external web "
 "server rather than your domain server."
 msgstr ""
-"Если вы размещаете сервер домена на удаленной машине или на своем локальном "
-"компьютере, вам необходимо добавить **10 Мбит/с исходящий** для каждого "
-"пользователя, которому вы хотите разрешить одновременно заходить на ваш "
-"домен. И всего **2 Мбит/с исходящий** на пользователя, если вы размещаете "
-"свои ресурсы на внешнем веб-сервере, а не на сервере домена."
+"Если вы размещаете сервер домена на удаленной машине или на своем "
+"локальном компьютере, вам необходимо добавить **10 Мбит/с исходящий** для"
+" каждого пользователя, которому вы хотите разрешить одновременно заходить"
+" на ваш домен. И всего **2 Мбит/с исходящий** на пользователя, если вы "
+"размещаете свои ресурсы на внешнем веб-сервере, а не на сервере домена."
 
 #: ../../source/explore/get-started/install.rst:50
 msgid ""
@@ -14158,8 +14166,9 @@ msgid ""
 "If you intend to use Overte in VR mode with an HMD, ensure your OpenVR or"
 " OpenXR runtime is also installed on your system before launching Overte."
 msgstr ""
-"Если вы планируете использовать Overte в режиме VR с HMD, то перед запуском "
-"убедитесь, что OpenVR или OpenVR Runtime уже установлены в вашей системе."
+"Если вы планируете использовать Overte в режиме VR с HMD, то перед "
+"запуском убедитесь, что OpenVR или OpenVR Runtime уже установлены в вашей"
+" системе."
 
 #: ../../source/explore/get-started/install.rst:64
 msgid ""
@@ -14211,8 +14220,8 @@ msgid ""
 "Mark the downloaded AppImage file as executable. (for example, with "
 "``chmod +x Overte-2025.12.1-x86_64.AppImage``.)"
 msgstr ""
-"Сделайте загруженный файл AppImage исполняемым. (например так: ``chmod +x "
-"Overte-2025.12.1-x86_64.AppImage``.)"
+"Сделайте загруженный файл AppImage исполняемым. (например так: ``chmod +x"
+" Overte-2025.12.1-x86_64.AppImage``.)"
 
 #: ../../source/explore/get-started/install.rst:92
 msgid ""
@@ -14249,10 +14258,10 @@ msgid ""
 " you can download the latest release from our `website "
 "<https://overte.org/downloads.html>`_."
 msgstr ""
-"Overte постоянно обновляется: мы работаем над улучшением производительности "
-"и добавлением новых возможностей, которые сделают ваше пребывание в "
-"метавселенной еще лучше. В любое время вы можете загрузить последнюю версию "
-"с нашего `сайта <https://overte.org/downloads.html>`_."
+"Overte постоянно обновляется: мы работаем над улучшением "
+"производительности и добавлением новых возможностей, которые сделают ваше"
+" пребывание в метавселенной еще лучше. В любое время вы можете загрузить "
+"последнюю версию с нашего `сайта <https://overte.org/downloads.html>`_."
 
 #: ../../source/explore/get-started/install.rst:104
 msgid ""
@@ -14296,10 +14305,10 @@ msgid ""
 "multiple files and settings that you may need once you install Overte "
 "again."
 msgstr ""
-"Если у вас возникли проблемы при загрузке интерфейса или локального сервера, "
-"попробуйте выполнить чистую установку. Чистая установка удаляет множество "
-"файлов и настроек, которые могут понадобиться вам при повторной установке "
-"Overte."
+"Если у вас возникли проблемы при загрузке интерфейса или локального "
+"сервера, попробуйте выполнить чистую установку. Чистая установка удаляет "
+"множество файлов и настроек, которые могут понадобиться вам при повторной"
+" установке Overte."
 
 #: ../../source/explore/get-started/install.rst:120
 msgid ""
@@ -14329,16 +14338,15 @@ msgstr ""
 
 #: ../../source/explore/get-started/install.rst:128
 msgid "Browse to `~/.config/` and delete all folders with \"Overte\" in the name."
-msgstr ""
-"Перейдите в `~/.config/` и удалите все директории с \"Overte\" в названии."
+msgstr "Перейдите в `~/.config/` и удалите все директории с \"Overte\" в названии."
 
 #: ../../source/explore/get-started/install.rst:129
 msgid ""
 ":ref:`download<download-overte>`, and :ref:`install<install-overte-"
 "linux>` Overte again."
 msgstr ""
-":ref:`скачайте<download-overte>`, и :ref:`установите<install-overte-linux>` "
-"Overte снова."
+":ref:`скачайте<download-overte>`, и :ref:`установите<install-overte-"
+"linux>` Overte снова."
 
 #: ../../source/explore/get-started/install.rst:133
 msgid "Windows Clean Install"
@@ -14362,8 +14370,8 @@ msgid ""
 "Once Overte is uninstalled, browse to your %Program Files% directory. "
 "Delete all folders with \"Overte\" in the name."
 msgstr ""
-"После удаления Overte перейдите в папку %Program Files%. Удалите все папки, "
-"связанные с Overte."
+"После удаления Overte перейдите в папку %Program Files%. Удалите все "
+"папки, связанные с Overte."
 
 #: ../../source/explore/get-started/install.rst:141
 msgid ""
@@ -14372,10 +14380,11 @@ msgid ""
 "client to another location on your computer before proceeding. Repeat for"
 " %AppData%/Roaming/Overte/assignment-client."
 msgstr ""
-"Следующие 3 шага навсегда удалят содержимое вашего локального сервера. Если "
-"вы хотите сохранить его содержимое, скопируйте %AppData%/Local/Overte/"
-"assignment-client в другое место на вашем компьютере, прежде чем продолжить. "
-"Повторите то же самое для %AppData%/Roaming/Overte/assignment-client."
+"Следующие 3 шага навсегда удалят содержимое вашего локального сервера. "
+"Если вы хотите сохранить его содержимое, скопируйте "
+"%AppData%/Local/Overte/assignment-client в другое место на вашем "
+"компьютере, прежде чем продолжить. Повторите то же самое для "
+"%AppData%/Roaming/Overte/assignment-client."
 
 #: ../../source/explore/get-started/install.rst:145
 #, python-format
@@ -14386,10 +14395,11 @@ msgid ""
 "View and make sure \"Hidden Items\" is checked. Delete all folders with "
 "\"Overte\" in the name."
 msgstr ""
-"Перейдите в папку %AppData% (обычно ``C:/Users/<ваше_имя_пользователя>/"
-"AppData/Local``). Если вы не видите папку, убедитесь, что у вас есть доступ "
-"к скрытым папкам: в проводнике файлов нажмите \"Вид\" и проверьте установлен "
-"ли флажок \"Скрытые элементы\". Удалите все папки, связанные с Overte."
+"Перейдите в папку %AppData% (обычно "
+"``C:/Users/<ваше_имя_пользователя>/AppData/Local``). Если вы не видите "
+"папку, убедитесь, что у вас есть доступ к скрытым папкам: в проводнике "
+"файлов нажмите \"Вид\" и проверьте установлен ли флажок \"Скрытые "
+"элементы\". Удалите все папки, связанные с Overte."
 
 #: ../../source/explore/get-started/install.rst:147
 #, python-format
@@ -14398,9 +14408,9 @@ msgid ""
 "``C:/Users/<your_username>/AppData/Roaming``). Delete all folders with "
 "\"Overte\" in the name."
 msgstr ""
-"Перейдите в папку роуминга %AppData% (обычно ``C:/Users/"
-"<ваше_имя_пользователя>/AppData/Roaming``). Удалите все папки, связанные с "
-"Overte."
+"Перейдите в папку роуминга %AppData% (обычно "
+"``C:/Users/<ваше_имя_пользователя>/AppData/Roaming``). Удалите все папки,"
+" связанные с Overte."
 
 #: ../../source/explore/get-started/install.rst:148
 msgid ""
@@ -14408,8 +14418,8 @@ msgid ""
 "To restore your local Server's content, copy the ``assignment-client`` "
 "folders you previously saved back into their respective locations."
 msgstr ""
-":ref:`Переустановите Overte<install-overte-windows>`, используя описанные "
-"выше шаги. Чтобы восстановить содержимое локального сервера, скопируйте "
+":ref:`Переустановите Overte<install-overte-windows>`, используя описанные"
+" выше шаги. Чтобы восстановить содержимое локального сервера, скопируйте "
 "ранее сохраненные папки ``assignment-client`` обратно."
 
 #: ../../source/explore/get-started/install.rst:153
@@ -14424,18 +14434,18 @@ msgid ""
 " you will not need to configure your audio devices any further."
 msgstr ""
 "При первом входе Overte сам определит системные настройки аудиоустройств "
-"вашего компьютера и будем использовать их для работы. Обычно ваш компьютер "
-"автоматически распознает подключенные наушники, и вам не потребуется "
-"дополнительно настраивать их."
+"вашего компьютера и будем использовать их для работы. Обычно ваш "
+"компьютер автоматически распознает подключенные наушники, и вам не "
+"потребуется дополнительно настраивать их."
 
 #: ../../source/explore/get-started/setup-audio.rst:7
 msgid ""
 "However, some audio setups do require additional configuration. If you "
 "need to change your audio settings, read on to find out more."
 msgstr ""
-"Однако для некоторых настроек звука требуется дополнительная конфигурация. "
-"Если вам необходимо изменить параметры звука, читайте дальше, чтобы узнать "
-"больше."
+"Однако для некоторых настроек звука требуется дополнительная "
+"конфигурация. Если вам необходимо изменить параметры звука, читайте "
+"дальше, чтобы узнать больше."
 
 #: ../../source/explore/get-started/setup-audio.rst:15
 msgid "Audio \"At a Glance\""
@@ -14448,9 +14458,10 @@ msgid ""
 "turned on or off in your Audio settings (from the Tablet or HUD, click "
 "**Audio**)."
 msgstr ""
-"Основные настройки звука отображаются в верхнем левом углу окна Интерфейса. "
-"Это называется \"Индикатор уровня звука\", и его можно включить или "
-"выключить в настройках звука (из Планшета или в HUD нажмите **Audio**)."
+"Основные настройки звука отображаются в верхнем левом углу окна "
+"Интерфейса. Это называется \"Индикатор уровня звука\", и его можно "
+"включить или выключить в настройках звука (из Планшета или в HUD нажмите "
+"**Audio**)."
 
 #: ../../source/explore/get-started/setup-audio.rst:23
 msgid "Change your Input or Output Device"
@@ -14467,14 +14478,14 @@ msgid ""
 "applications on your computer, then you can change your device in the "
 "application."
 msgstr ""
-"Пространственный 3D-звук Overte точно улучшит ваше погружение в кибер-"
-"пространстве, независимо от того, используете ли вы режим рабочего стола или "
-"VR. По умолчанию мы выберем аудиоустройства, обнаруженные вашей операционной "
-"системой или VR-шлемом. Если вы хотите использовать другой шлем или "
-"аудиосистему, чем задано в системе, вы можете изменить устройство по "
-"умолчанию на вашем компьютере. Если вам необходимо использовать для Overte "
-"другое устройство, отличное от других приложений на вашем компьютере, вы "
-"можете изменить устройство в самом приложении."
+"Пространственный 3D-звук Overte точно улучшит ваше погружение в "
+"кибер-пространстве, независимо от того, используете ли вы режим рабочего "
+"стола или VR. По умолчанию мы выберем аудиоустройства, обнаруженные вашей"
+" операционной системой или VR-шлемом. Если вы хотите использовать другой "
+"шлем или аудиосистему, чем задано в системе, вы можете изменить "
+"устройство по умолчанию на вашем компьютере. Если вам необходимо "
+"использовать для Overte другое устройство, отличное от других приложений "
+"на вашем компьютере, вы можете изменить устройство в самом приложении."
 
 #: ../../source/explore/get-started/setup-audio.rst:28
 msgid ""
@@ -14483,9 +14494,9 @@ msgid ""
 "devices include a USB microphone or a microphone headset that is plugged "
 "into your computer."
 msgstr ""
-"*Устройство ввода звука* — это любое устройство, которое захватывает звук и "
-"генерирует сигнал, доступный для других устройств. Примеры устройств ввода "
-"звука: USB-микрофон, микрофон-гарнитура, подключённая к компьютеру."
+"*Устройство ввода звука* — это любое устройство, которое захватывает звук"
+" и генерирует сигнал, доступный для других устройств. Примеры устройств "
+"ввода звука: USB-микрофон, микрофон-гарнитура, подключённая к компьютеру."
 
 #: ../../source/explore/get-started/setup-audio.rst:29
 msgid ""
@@ -14496,8 +14507,8 @@ msgid ""
 msgstr ""
 "*Устройство вывода звука* — это любое устройство, которое получает "
 "информацию из аудиофайлов и преобразует ее в слышимые звуковые сигналы. "
-"Примерами устройств вывода звука могут служить колонки вашего компьютера, "
-"наушники или большие колонки в кинотеатре."
+"Примерами устройств вывода звука могут служить колонки вашего компьютера,"
+" наушники или большие колонки в кинотеатре."
 
 #: ../../source/explore/get-started/setup-audio.rst:31
 msgid ""
@@ -14507,10 +14518,10 @@ msgid ""
 " different. In these cases, we encourage you to enable `acoustic echo "
 "cancellation <#id1>`_ for improved audio quality."
 msgstr ""
-"Если вы используете гарнитуру с микрофоном, то устройства ввода и вывода, "
-"скорее всего, будут одним и тем же устройством. Однако, если вы используете "
-"В таких случаях мы рекомендуем включить акустическое `подавление эха <#id1>"
-"`_ для улучшения качества звука."
+"Если вы используете гарнитуру с микрофоном, то устройства ввода и вывода,"
+" скорее всего, будут одним и тем же устройством. Однако, если вы "
+"используете В таких случаях мы рекомендуем включить акустическое "
+"`подавление эха <#id1>`_ для улучшения качества звука."
 
 #: ../../source/explore/get-started/setup-audio.rst:33
 msgid ""
@@ -14518,9 +14529,10 @@ msgid ""
 " to completely eliminate any unwanted speaker echo and background sounds "
 "coming from your avatar when you are not talking."
 msgstr ""
-"Также вы можете попробовать использовать функцию `\"нажми и говори\" (push-"
-"to-talk) <#enable-push-to-talk-ptt>`_ , чтобы полностью убрать любое "
-"нежелательное эхо от динамика и фоновые звуки, когда вы не говорите."
+"Также вы можете попробовать использовать функцию `\"нажми и говори\" "
+"(push-to-talk) <#enable-push-to-talk-ptt>`_ , чтобы полностью убрать "
+"любое нежелательное эхо от динамика и фоновые звуки, когда вы не "
+"говорите."
 
 #: ../../source/explore/get-started/setup-audio.rst:35
 msgid "To change your audio devices:"
@@ -14553,11 +14565,11 @@ msgid ""
 "connection. On a 2.4Ghz connection, you may experience audio breakup and "
 "occasional disconnects."
 msgstr ""
-"С Overte можно использовать Bluetooth-гарнитуры, например AirPods. Однако "
-"следует учитывать, что у них есть ограничения, и они могут работать не во "
-"всех условиях. При использовании Wi-Fi убедитесь, что вы используете Wi-Fi "
-"соединение 5 ГГц. При соединении 2,4 ГГц возможны прерывания звука и "
-"периодические разрывы связи."
+"С Overte можно использовать Bluetooth-гарнитуры, например AirPods. Однако"
+" следует учитывать, что у них есть ограничения, и они могут работать не "
+"во всех условиях. При использовании Wi-Fi убедитесь, что вы используете "
+"Wi-Fi соединение 5 ГГц. При соединении 2,4 ГГц возможны прерывания звука "
+"и периодические разрывы связи."
 
 #: ../../source/explore/get-started/setup-audio.rst:47
 msgid ""
@@ -14574,8 +14586,8 @@ msgid ""
 "microphone for input. This allows you to take advantage of the stereo "
 "audio at a high quality."
 msgstr ""
-"Использовать Bluetooth-гарнитуру только в качестве устройства вывода, а для "
-"ввода использовать другой микрофон. Это позволит вам воспользоваться "
+"Использовать Bluetooth-гарнитуру только в качестве устройства вывода, а "
+"для ввода использовать другой микрофон. Это позволит вам воспользоваться "
 "преимуществами стереозвука."
 
 #: ../../source/explore/get-started/setup-audio.rst:50
@@ -14584,8 +14596,9 @@ msgid ""
 "only experience mono sound at a reduced quality, rather than Overte's "
 "stereo audio."
 msgstr ""
-"Использовать встроенный микрофон Bluetooth-гарнитуры. В этом случае другие "
-"пользователи будут слышать только монофонический звук, а не стерео."
+"Использовать встроенный микрофон Bluetooth-гарнитуры. В этом случае "
+"другие пользователи будут слышать только монофонический звук, а не "
+"стерео."
 
 #: ../../source/explore/get-started/setup-audio.rst:54
 msgid "Acoustic Echo Cancellation"
@@ -14601,8 +14614,8 @@ msgid ""
 msgstr ""
 "Акустическое эхо — это процесс, при котором звуки из ваших динамиков "
 "улавливаются и передаются микрофоном, вызывая эффект эха. Это часто "
-"происходит при использовании Overte со встроенным микрофоном и динамиками "
-"ноутбука (т.е. \"открытый микрофон\"), а не с отдельной гарнитурой."
+"происходит при использовании Overte со встроенным микрофоном и динамиками"
+" ноутбука (т.е. \"открытый микрофон\"), а не с отдельной гарнитурой."
 
 #: ../../source/explore/get-started/setup-audio.rst:58
 msgid ""
@@ -14611,10 +14624,10 @@ msgid ""
 "default, acoustic echo cancellation is turned on, and you can turn it off"
 " in the **Audio** app."
 msgstr ""
-"\"Акустическое эхоподавление\" — это технология, которая улучшает качество "
-"голоса, предотвращая эхо, возникающее при использовании открытого микрофона. "
-"По умолчанию акустическое эхоподавление включено, и вы можете отключить его "
-"в приложении **Audio**."
+"\"Акустическое эхоподавление\" — это технология, которая улучшает "
+"качество голоса, предотвращая эхо, возникающее при использовании "
+"открытого микрофона. По умолчанию акустическое эхоподавление включено, и "
+"вы можете отключить его в приложении **Audio**."
 
 #: ../../source/explore/get-started/setup-audio.rst:60
 msgid ""
@@ -14628,16 +14641,16 @@ msgstr ""
 #: ../../source/explore/get-started/setup-audio.rst:62
 msgid "For best performance with open mic setups, ensure that you:"
 msgstr ""
-"Для достижения наилучших результатов при использовании открытых микрофонов "
-"убедитесь, что:"
+"Для достижения наилучших результатов при использовании открытых "
+"микрофонов убедитесь, что:"
 
 #: ../../source/explore/get-started/setup-audio.rst:64
 msgid ""
 "Disable any processing and effects on the input and output devices. This "
 "includes:"
 msgstr ""
-"Отключена любая обработка и эффекты на входных и выходных устройствах. Это "
-"включает в себя:"
+"Отключена любая обработка и эффекты на входных и выходных устройствах. "
+"Это включает в себя:"
 
 #: ../../source/explore/get-started/setup-audio.rst:66
 msgid ""
@@ -14645,9 +14658,9 @@ msgid ""
 "<https://support.microsoft.com/en-us/topic/disable-audio-enhancements-"
 "0ec686c4-8d79-4588-b7e7-9287dd296f72>`_ for instructions."
 msgstr ""
-"На Windows: Отключите все 'Улучшения'; смотрите `Поддержка Microsoft, раздел "
-"<https://support.microsoft.com/en-us/topic/disable-audio-enhancements-"
-"0ec686c4-8d79-4588-b7e7-9287dd296f72>`_ ."
+"На Windows: Отключите все 'Улучшения'; смотрите `Поддержка Microsoft, "
+"раздел <https://support.microsoft.com/en-us/topic/disable-audio-"
+"enhancements-0ec686c4-8d79-4588-b7e7-9287dd296f72>`_ ."
 
 #: ../../source/explore/get-started/setup-audio.rst:68
 msgid ""
@@ -14679,9 +14692,9 @@ msgid ""
 msgstr ""
 "Технология акустического подавления эха улавливает звуки вокруг вас и "
 "пытается идентифицировать эхо при его появлении. Это означает, что со "
-"временем она будет работать более точно. Поэтому не расстраивайтесь, если "
-"услышите небольшое эхо... оно уменьшится по мере того, как технология будет "
-"обучаться распознавать ваш голос и голоса людей вокруг!"
+"временем она будет работать более точно. Поэтому не расстраивайтесь, если"
+" услышите небольшое эхо... оно уменьшится по мере того, как технология "
+"будет обучаться распознавать ваш голос и голоса людей вокруг!"
 
 #: ../../source/explore/get-started/setup-audio.rst:74
 msgid "To speed up this \"learning\" process, you can:"
@@ -14710,12 +14723,12 @@ msgid ""
 "word you said! The good news is that you can test your audio setup to "
 "make sure that both your input and output devices are working correctly."
 msgstr ""
-"Звук является неотъемлемой частью социального VR, поэтому, конечно же, мы "
-"хотим убедиться, что ваши устройства работают правильно и что вас слышат "
-"все! Нет ничего более раздражающего, чем подойти к друзьям в виртуальном "
-"мире и обнаружить, что они не расслышали ничего, что вы сказали! Не страшно, "
-"вы можете проверить свою аудиосистему и убедиться в правильной работе как "
-"аудиоустройств ввода и вывода."
+"Звук является неотъемлемой частью социального VR, поэтому, конечно же, мы"
+" хотим убедиться, что ваши устройства работают правильно и что вас слышат"
+" все! Нет ничего более раздражающего, чем подойти к друзьям в виртуальном"
+" мире и обнаружить, что они не расслышали ничего, что вы сказали! Не "
+"страшно, вы можете проверить свою аудиосистему и убедиться в правильной "
+"работе как аудиоустройств ввода и вывода."
 
 #: ../../source/explore/get-started/setup-audio.rst:85
 msgid ""
@@ -14723,8 +14736,8 @@ msgid ""
 "heading back to the Tutorial place prior to checking your voice input if "
 "you do not want others to hear your microphone check."
 msgstr ""
-"Для 'Проверки голоса' необходимо включить микрофон (снять с mute)!Если вы не "
-"хотите, чтобы другие слышали проверку микрофона, рекомендуем сначала "
+"Для 'Проверки голоса' необходимо включить микрофон (снять с mute)!Если вы"
+" не хотите, чтобы другие слышали проверку микрофона, рекомендуем сначала "
 "вернуться в Место \"Обучение\" (Tutorial)."
 
 #: ../../source/explore/get-started/setup-audio.rst:88
@@ -14735,16 +14748,17 @@ msgid ""
 "desired sound."
 msgstr ""
 "Нажмите 'Проверка голоса', чтобы проверить устройство ввода. Говорите в "
-"микрофон, и звук будет воспроизводиться через выбранное устройство вывода. "
-"Сделайте необходимые настройки, чтобы добиться желаемого звучания."
+"микрофон, и звук будет воспроизводиться через выбранное устройство "
+"вывода. Сделайте необходимые настройки, чтобы добиться желаемого "
+"звучания."
 
 #: ../../source/explore/get-started/setup-audio.rst:89
 msgid ""
 "Click 'Test Your Sound' to test your output device. Adjust the headset "
 "and/or application volume until the sound is a comfortable volume."
 msgstr ""
-"Нажмите 'Проверка звука', чтобы проверить устройство вывода. Отрегулируйте "
-"громкость гарнитуры и/или приложения до комфортного уровня."
+"Нажмите 'Проверка звука', чтобы проверить устройство вывода. "
+"Отрегулируйте громкость гарнитуры и/или приложения до комфортного уровня."
 
 #: ../../source/explore/get-started/setup-audio.rst:93
 msgid "Adjust In-World Volume"
@@ -17108,9 +17122,9 @@ msgid ""
 "Overte `Matrix <https://matrix.to/#/#overte:overte.org>`_ |Matrix| or "
 "`Discord server <https://discord.gg/4YuQvc8K2f>`_ |Discord|."
 msgstr ""
-"Помимо документации, вы можете присоединится к обсуждению в Overte `Matrix "
-"<https://matrix.to/#/#overte:overte.org>`_ |Matrix| или `сервере Discord "
-"<https://discord.gg/4YuQvc8K2f>`_ |Discord|."
+"Помимо документации, вы можете присоединится к обсуждению в Overte "
+"`Matrix <https://matrix.to/#/#overte:overte.org>`_ |Matrix| или `сервере "
+"Discord <https://discord.gg/4YuQvc8K2f>`_ |Discord|."
 
 #: ../../source/home.rst:20
 msgid "This documentation is authored in `English <https://docs.overte.org/>`_."
@@ -19510,10 +19524,11 @@ msgid ""
 "version has been released, all of our users will be prompted to update to"
 " the latest (and most stable) release."
 msgstr ""
-"Overte постоянно развивается: мы работаем над повышением производительности "
-"и добавлением функций, которые сделают ваше пребывание в метавселенной еще "
-"комфортнее. Если вышла новая версия, всем нашим пользователям будет "
-"предложено обновиться до последней (и наиболее стабильной) версии."
+"Overte постоянно развивается: мы работаем над повышением "
+"производительности и добавлением функций, которые сделают ваше пребывание"
+" в метавселенной еще комфортнее. Если вышла новая версия, всем нашим "
+"пользователям будет предложено обновиться до последней (и наиболее "
+"стабильной) версии."
 
 #: ../../source/host/maintain-domain/update-software.rst:12
 msgid "Protocol Compatibility"
@@ -33499,3 +33514,20 @@ msgstr ""
 
 #~ msgid "Toggle Local/World Mode"
 #~ msgstr ""
+
+#~ msgid "*Last Updated on 2025-03-17*"
+#~ msgstr ""
+
+#~ msgid "*Last Updated on 2026-04-16*"
+#~ msgstr ""
+
+#~ msgid ""
+#~ "If you want to build Debug or "
+#~ "RelWithDebInfo versions, change the "
+#~ "`build_type` to `Debug` or `RelWithDebInfo`"
+#~ " and run the command again. E.g.:"
+#~ msgstr ""
+
+#~ msgid "*Last Updated on 2025-08-01*"
+#~ msgstr ""
+
